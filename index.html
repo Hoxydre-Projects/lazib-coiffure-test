@@ -96,77 +96,84 @@
 .compo-f2b2d778 .echantillon { height: clamp(180px,24svh,330px); } }
 @media(prefers-reduced-motion:reduce) { .compo-f2b2d778 .outil, .compo-f2b2d778 .cheveux, .compo-f2b2d778 .lame-a, .compo-f2b2d778 .lame-b { transition: none; } }
 @media (prefers-reduced-motion: reduce) { .compo-f2b2d778, .compo-f2b2d778 *, .compo-f2b2d778 *::before, .compo-f2b2d778 *::after { animation: none !important; transition: none !important; } }
-.compo-f6d41475 { background: #F4F2ED; color: #171412; overflow: hidden; }
-.compo-f6d41475 .suite { display: grid; min-height: 82svh; }
-.compo-f6d41475 .prestations { padding: 54px 6vw; display: flex; flex-direction: column; justify-content: center; gap: 38px; }
-.compo-f6d41475 .ligne { border-top: 1px solid #A7A49E; padding-top: 20px; scroll-margin-top: 100px; }
-.compo-f6d41475 .ligne h2, .compo-f6d41475 .rue h2 { margin: 0; font: 400 clamp(76px,17vw,194px)/.92 var(--titre); letter-spacing: -.015em; color: #171412; text-transform: uppercase; }
-.compo-f6d41475 .ligne p, .compo-f6d41475 .rue p { max-width: 36ch; font: 400 clamp(16px,1.25vw,23px)/1.5 var(--corps); margin: 15px 0 0; }
-.compo-f6d41475 .adresse { position: relative; display: flex; flex-direction: column; justify-content: space-between; background: #A63D1D; color: #fff; padding: 25px 6vw 54px; overflow: hidden; isolation: isolate; }
-.compo-f6d41475 .adresse .numero { font: 400 clamp(210px,66vw,600px)/.84 var(--titre); margin: -.055em 0 26px; letter-spacing: -.035em; color: #F4F2ED; }
-.compo-f6d41475 .rue h2 { color: #fff; font-size: clamp(46px,9vw,100px); }
-.compo-f6d41475 .rue .btn { display: inline-flex; background: #F4F2ED; color: #171412; margin-top: 28px; padding: 17px 24px; }
-.compo-f6d41475 .rue p { color: #fff; }
-@media(min-width:52rem) { .compo-f6d41475 .suite { grid-template-columns: 58% 42%; min-height: 90svh; }
-.compo-f6d41475 .prestations { padding: 6vw 5vw; gap: 5vw; }
-.compo-f6d41475 .ligne h2 { font-size: clamp(100px,12vw,250px); }
-.compo-f6d41475 .adresse { padding: 4vw; }
-.compo-f6d41475 .adresse .numero { font-size: clamp(250px,31vw,680px); }
-.compo-f6d41475 .rue h2 { font-size: clamp(58px,5vw,120px); } }
-@media (prefers-reduced-motion: reduce) { .compo-f6d41475, .compo-f6d41475 *, .compo-f6d41475 *::before, .compo-f6d41475 *::after { animation: none !important; transition: none !important; } }
-.compo-6cd5e8ed { background: #E3E4E0; color: #171412; }
-.compo-6cd5e8ed .miroir-scene { display: grid; align-items: center; box-sizing: border-box; padding: clamp(14px,3svh,42px) 6vw; }
-.compo-6cd5e8ed .cabine { display: grid; align-items: center; gap: clamp(12px,2svh,26px); width: 100%; max-width: 2100px; margin-inline: auto; }
-.compo-6cd5e8ed .reflet { margin: 0; width: min(100%,30svh); justify-self: center; }
-.compo-6cd5e8ed .cadre { border-radius: 50% 50% 5px 5px / 42% 42% 5px 5px; background: linear-gradient(110deg,#777A78,#FAFAF7 23%,#999E9C 48%,#F8F9F6 74%,#777A78); padding: 6px; box-shadow: 0 10px 22px #17141220; }
-.compo-6cd5e8ed .cadre svg { display: block; width: 100%; height: auto; border-radius: inherit; overflow: hidden; }
-.compo-6cd5e8ed .masse { clip-path: inset(0 0 0 0) view-box; transition: clip-path .58s cubic-bezier(.22,.75,.2,1); }
-.compo-6cd5e8ed .guide { opacity: 1; transform: translateY(105px); transition: transform .58s cubic-bezier(.22,.75,.2,1),opacity .25s; }
-.compo-6cd5e8ed .peigne-miroir { transform: translateY(calc(298px * var(--avance,1))); opacity: clamp(0,calc((1 - var(--avance,1)) * 5),1); }
-.compo-6cd5e8ed .temoin { transform: translateX(calc(13px * var(--avance,1))); transform-origin: 175px 105px; }
-.compo-6cd5e8ed .cabine:has(input[value=dessous]:checked) .masse { clip-path: inset(0 0 29% 0) view-box; }
-.compo-6cd5e8ed .cabine:has(input[value=epaules]:checked) .masse { clip-path: inset(0 0 39% 0) view-box; }
-.compo-6cd5e8ed .cabine:has(input[value=dessus]:checked) .masse { clip-path: inset(0 0 48% 0) view-box; }
-.compo-6cd5e8ed .cabine:has(input[value=dessous]:checked) .guide { opacity: 1; transform: translateY(41px); }
-.compo-6cd5e8ed .cabine:has(input[value=epaules]:checked) .guide { opacity: 1; transform: translateY(0); }
-.compo-6cd5e8ed .cabine:has(input[value=dessus]:checked) .guide { opacity: 1; transform: translateY(-37px); }
-.compo-6cd5e8ed .cabine:has(input:not([value=avant]):checked) .peigne-miroir { opacity: 0; }
-.compo-6cd5e8ed .reflet p { margin: 8px 0 0; font: 400 12px/1.3 var(--corps); color: #554C46; }
-.compo-6cd5e8ed .conseil { min-width: 0; max-width: 690px; }
-.compo-6cd5e8ed .conseil h2 { margin: 0 0 10px; font: 400 clamp(38px,10.8vw,80px)/.94 var(--titre); letter-spacing: -.015em; text-transform: uppercase; color: #171412; }
-.compo-6cd5e8ed .conseil p { margin: 0; max-width: 39ch; font: 400 clamp(15px,1.2vw,22px)/1.38 var(--corps); }
-.compo-6cd5e8ed .etapes-miroir { min-height: 2.9em; }
-.compo-6cd5e8ed .longueurs { margin: 13px 0 12px; border-top: 1px solid #A8A8A2; }
-.compo-6cd5e8ed .longueurs label { display: flex; align-items: center; gap: 12px; min-height: 44px; border-bottom: 1px solid #A8A8A2; cursor: pointer; font: 500 clamp(15px,1.2vw,22px)/1.3 var(--corps); transition: color .2s; }
-.compo-6cd5e8ed .longueurs label:hover, .compo-6cd5e8ed .longueurs label:has(input:checked) { color: #873018; }
-.compo-6cd5e8ed .longueurs input { accent-color: #A63D1D; width: 18px; height: 18px; margin: 0; flex: none; }
-.compo-6cd5e8ed .longueurs label:focus-within { outline: 3px solid #A63D1D; outline-offset: 2px; }
-.compo-6cd5e8ed .phrase { min-height: 3.8em; color: #733019; }
-.compo-6cd5e8ed .phrase p { display: none; }
-.compo-6cd5e8ed .cabine:has(input[value=avant]:checked) .initial, .compo-6cd5e8ed .cabine:has(input[value=dessous]:checked) .dessous, .compo-6cd5e8ed .cabine:has(input[value=epaules]:checked) .epaules, .compo-6cd5e8ed .cabine:has(input[value=dessus]:checked) .dessus { display: block; }
-.compo-6cd5e8ed .conseil .btn { display: inline-flex; align-items: center; justify-content: center; background: #A63D1D; color: #fff; padding: 14px 22px; margin-top: 8px; font: 600 16px/1.2 var(--corps); }
-@media(min-width:52rem) { .compo-6cd5e8ed .miroir-scene { padding: 4svh 6vw; min-height: 88svh; }
-.compo-6cd5e8ed .cabine { grid-template-columns: 48% 1fr; gap: 7vw; }
-.compo-6cd5e8ed .reflet { width: min(100%,65svh); }
-.compo-6cd5e8ed .cadre { padding: clamp(7px,.75vw,16px); }
-.compo-6cd5e8ed .reflet p { font-size: clamp(13px,1vw,18px); margin-top: 14px; }
-.compo-6cd5e8ed .conseil h2 { font-size: clamp(58px,6.5vw,150px); margin-bottom: 22px; }
-.compo-6cd5e8ed .longueurs { margin: 24px 0 20px; }
-.compo-6cd5e8ed .longueurs label { min-height: clamp(48px,6.3svh,76px); }
-.compo-6cd5e8ed .phrase { min-height: 4em; }
-.compo-6cd5e8ed .conseil .btn { padding: 17px 26px; margin-top: 14px; } }
-@media(max-width:51.99rem) and (max-height:740px) { .compo-6cd5e8ed .reflet { width: min(100%,23svh); }
-.compo-6cd5e8ed .conseil h2 { font-size: clamp(32px,9vw,48px); }
-.compo-6cd5e8ed .etapes-miroir { min-height: 2.6em; }
-.compo-6cd5e8ed .conseil p { font-size: 14px; }
-.compo-6cd5e8ed .longueurs { margin: 9px 0; }
-.compo-6cd5e8ed .phrase { min-height: 3em; }
-.compo-6cd5e8ed .miroir-scene { padding-block: 12px; }
-.compo-6cd5e8ed .cabine { gap: 10px; } }
-@media(prefers-reduced-motion:reduce) { .compo-6cd5e8ed .masse, .compo-6cd5e8ed .guide, .compo-6cd5e8ed .longueurs label { transition: none; }
-.compo-6cd5e8ed .peigne-miroir { display: none; }
-.compo-6cd5e8ed .temoin { transform: none; } }
-@media (prefers-reduced-motion: reduce) { .compo-6cd5e8ed, .compo-6cd5e8ed *, .compo-6cd5e8ed *::before, .compo-6cd5e8ed *::after { animation: none !important; transition: none !important; } }
+.compo-9638d62e { background: #F4F2ED; color: #171412; overflow: hidden; }
+.compo-9638d62e .suite { display: grid; min-height: 100svh; }
+.compo-9638d62e .matiere { position: relative; margin: 0; min-height: 48svh; background: #3B2119; overflow: hidden; }
+.compo-9638d62e .matiere img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; filter: saturate(.95) contrast(1.05); }
+.compo-9638d62e .matiere:after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg,transparent 45%,rgba(23,20,18,.72)); }
+.compo-9638d62e .matiere figcaption { position: absolute; z-index: 1; left: 6vw; bottom: 24px; max-width: 22ch; color: #F4F2ED; font: 500 clamp(16px,1.25vw,23px)/1.25 var(--corps); }
+.compo-9638d62e .prestations { padding: 44px 6vw 54px; display: flex; flex-direction: column; justify-content: center; gap: 30px; }
+.compo-9638d62e .intro { margin: 0 0 4px; max-width: 28ch; font: 500 clamp(18px,1.5vw,27px)/1.25 var(--corps); color: #A63D1D; }
+.compo-9638d62e .ligne { border-top: 1px solid #A7A49E; padding-top: 16px; scroll-margin-top: 100px; }
+.compo-9638d62e .ligne h2, .compo-9638d62e .rue h2 { margin: 0; font: 400 clamp(68px,16vw,190px)/.9 var(--titre); letter-spacing: -.015em; color: #171412; text-transform: uppercase; }
+.compo-9638d62e .ligne p, .compo-9638d62e .rue p { max-width: 37ch; font: 400 clamp(16px,1.2vw,22px)/1.45 var(--corps); margin: 12px 0 0; }
+.compo-9638d62e .ligne a { display: inline-block; margin-top: 14px; color: #A63D1D; font: 600 15px/1.2 var(--corps); text-decoration: underline; text-underline-offset: 5px; }
+.compo-9638d62e .adresse { position: relative; display: flex; flex-direction: column; justify-content: space-between; background: #A63D1D; color: #fff; padding: 25px 6vw 54px; overflow: hidden; isolation: isolate; }
+.compo-9638d62e .adresse .numero { font: 400 clamp(210px,66vw,600px)/.84 var(--titre); margin: -.055em 0 26px; letter-spacing: -.035em; color: #F4F2ED; }
+.compo-9638d62e .rue h2 { color: #fff; font-size: clamp(46px,9vw,100px); }
+.compo-9638d62e .rue p { color: #fff; }
+.compo-9638d62e .rue .btn { display: inline-flex; background: #F4F2ED; color: #171412; margin-top: 28px; padding: 17px 24px; }
+@media(min-width:52rem) { .compo-9638d62e .suite { grid-template-columns: 30% 38% 32%; min-height: 88svh; }
+.compo-9638d62e .matiere { min-height: 100%; }
+.compo-9638d62e .matiere figcaption { left: 2.5vw; bottom: 3vw; }
+.compo-9638d62e .prestations { padding: 5vw 4vw; gap: 3.5vw; }
+.compo-9638d62e .intro { font-size: clamp(19px,1.35vw,26px); }
+.compo-9638d62e .ligne h2 { font-size: clamp(78px,8vw,170px); }
+.compo-9638d62e .ligne p { max-width: 29ch; }
+.compo-9638d62e .adresse { padding: 4vw 3.5vw; }
+.compo-9638d62e .adresse .numero { font-size: clamp(240px,25vw,560px); }
+.compo-9638d62e .rue h2 { font-size: clamp(52px,4.2vw,100px); } }
+@media(max-width:51.99rem) and (max-height:740px) { .compo-9638d62e .matiere { min-height: 37svh; }
+.compo-9638d62e .prestations { padding-block: 30px; gap: 22px; }
+.compo-9638d62e .ligne h2 { font-size: clamp(58px,15vw,110px); }
+.compo-9638d62e .ligne p { font-size: 15px; }
+.compo-9638d62e .adresse { padding-block: 20px 38px; } }
+@media (prefers-reduced-motion: reduce) { .compo-9638d62e, .compo-9638d62e *, .compo-9638d62e *::before, .compo-9638d62e *::after { animation: none !important; transition: none !important; } }
+.compo-97104400 { background: #E3E4E0; color: #171412; }
+.compo-97104400 .miroir-scene { display: grid; align-items: center; box-sizing: border-box; padding: clamp(14px,3svh,42px) 6vw; }
+.compo-97104400 .cabine { display: grid; align-items: center; gap: clamp(12px,2svh,26px); width: 100%; max-width: 2100px; margin-inline: auto; }
+.compo-97104400 .reflet { margin: 0; width: min(100%,30svh); justify-self: center; }
+.compo-97104400 .cadre { border-radius: 50% 50% 5px 5px / 42% 42% 5px 5px; background: linear-gradient(110deg,#777A78,#FAFAF7 23%,#999E9C 48%,#F8F9F6 74%,#777A78); padding: 6px; box-shadow: 0 10px 22px #17141220; }
+.compo-97104400 .cadre svg { display: block; width: 100%; height: auto; border-radius: inherit; overflow: hidden; }
+.compo-97104400 .masse { clip-path: inset(0 0 0 0); transition: clip-path .58s cubic-bezier(.22,.75,.2,1); }
+.compo-97104400 .guide { opacity: 1; transform: translateY(105px); transition: transform .58s cubic-bezier(.22,.75,.2,1),opacity .25s; }
+.compo-97104400 .cabine:has(input[value=dessous]:checked) .masse { clip-path: inset(0 0 29% 0); }
+.compo-97104400 .cabine:has(input[value=epaules]:checked) .masse { clip-path: inset(0 0 39% 0); }
+.compo-97104400 .cabine:has(input[value=dessus]:checked) .masse { clip-path: inset(0 0 48% 0); }
+.compo-97104400 .cabine:has(input[value=dessous]:checked) .guide { transform: translateY(41px); }
+.compo-97104400 .cabine:has(input[value=epaules]:checked) .guide { transform: translateY(0); }
+.compo-97104400 .cabine:has(input[value=dessus]:checked) .guide { transform: translateY(-37px); }
+.compo-97104400 .reflet p { margin: 8px 0 0; font: 400 12px/1.3 var(--corps); color: #554C46; }
+.compo-97104400 .conseil { min-width: 0; max-width: 690px; }
+.compo-97104400 .conseil h2 { margin: 0 0 10px; font: 400 clamp(38px,10.8vw,80px)/.94 var(--titre); letter-spacing: -.015em; text-transform: uppercase; color: #171412; }
+.compo-97104400 .conseil>p { margin: 0; max-width: 39ch; font: 400 clamp(15px,1.2vw,22px)/1.38 var(--corps); }
+.compo-97104400 .longueurs { margin: 13px 0 12px; border-top: 1px solid #A8A8A2; }
+.compo-97104400 .longueurs label { display: flex; align-items: center; gap: 12px; min-height: 44px; border-bottom: 1px solid #A8A8A2; cursor: pointer; font: 500 clamp(15px,1.2vw,22px)/1.3 var(--corps); transition: color .2s; }
+.compo-97104400 .longueurs label:hover, .compo-97104400 .longueurs label:has(input:checked) { color: #873018; }
+.compo-97104400 .longueurs input { accent-color: #A63D1D; width: 18px; height: 18px; margin: 0; flex: none; }
+.compo-97104400 .longueurs label:focus-within { outline: 3px solid #A63D1D; outline-offset: 2px; }
+.compo-97104400 .phrase { min-height: 3.8em; color: #733019; }
+.compo-97104400 .phrase p { display: none; }
+.compo-97104400 .cabine:has(input[value=avant]:checked) .initial, .compo-97104400 .cabine:has(input[value=dessous]:checked) .dessous, .compo-97104400 .cabine:has(input[value=epaules]:checked) .epaules, .compo-97104400 .cabine:has(input[value=dessus]:checked) .dessus { display: block; }
+.compo-97104400 .conseil .btn { display: inline-flex; align-items: center; justify-content: center; background: #A63D1D; color: #fff; padding: 14px 22px; margin-top: 8px; font: 600 16px/1.2 var(--corps); }
+@media(min-width:52rem) { .compo-97104400 .miroir-scene { padding: 4svh 6vw; min-height: 88svh; }
+.compo-97104400 .cabine { grid-template-columns: 48% 1fr; gap: 7vw; }
+.compo-97104400 .reflet { width: min(100%,65svh); }
+.compo-97104400 .cadre { padding: clamp(7px,.75vw,16px); }
+.compo-97104400 .reflet p { font-size: clamp(13px,1vw,18px); margin-top: 14px; }
+.compo-97104400 .conseil h2 { font-size: clamp(58px,6.5vw,150px); margin-bottom: 22px; }
+.compo-97104400 .longueurs { margin: 24px 0 20px; }
+.compo-97104400 .longueurs label { min-height: clamp(48px,6.3svh,76px); }
+.compo-97104400 .phrase { min-height: 4em; }
+.compo-97104400 .conseil .btn { padding: 17px 26px; margin-top: 14px; } }
+@media(max-width:51.99rem) and (max-height:740px) { .compo-97104400 .reflet { width: min(100%,23svh); }
+.compo-97104400 .conseil h2 { font-size: clamp(32px,9vw,48px); }
+.compo-97104400 .conseil>p { font-size: 14px; }
+.compo-97104400 .longueurs { margin: 9px 0; }
+.compo-97104400 .phrase { min-height: 3em; }
+.compo-97104400 .miroir-scene { padding-block: 12px; } }
+@media(prefers-reduced-motion:reduce) { .compo-97104400 .masse, .compo-97104400 .guide, .compo-97104400 .longueurs label { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .compo-97104400, .compo-97104400 *, .compo-97104400 *::before, .compo-97104400 *::after { animation: none !important; transition: none !important; } }
 </style>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:title" content="Lazib Coiffure | Coiffeur à Gentilly">
@@ -202,12 +209,12 @@
 <div class="coupe"><figure data-entre="non"><img src="images/peigne.svg" alt="Un peigne sépare une mèche humide tenue entre les doigts" width="1280" height="853" loading="lazy"></figure><div class="atelier"><p class="legende">La coupe</p><h2>Juste les<br>pointes ?</h2><p class="explication">On peut garder une ligne bien nette ou alléger le bord avec la pointe des ciseaux.</p><div class="essai"><div class="echantillon" aria-hidden="true"><div class="cheveux"></div><svg class="outil" viewBox="0 0 160 270" fill="none"><g class="lame-a"><path d="M74 154 Q67 71 47 5 Q46 82 58 152 L90 204" fill="#A2A8AA" stroke="#F9F8F5" stroke-width="2"></path><ellipse cx="106" cy="225" rx="22" ry="29" transform="rotate(-25 106 225)" stroke="#CBCECF" stroke-width="8"></ellipse><path d="M123 248 Q131 265 148 259" stroke="#CBCECF" stroke-width="7" stroke-linecap="round"></path></g><g class="lame-b"><path d="M65 151 Q87 66 112 6 Q108 84 79 156 L48 202" fill="#E0E2E1" stroke="#fff" stroke-width="2"></path><ellipse cx="35" cy="223" rx="22" ry="29" transform="rotate(20 35 223)" stroke="#E1E2DF" stroke-width="8"></ellipse></g><circle cx="72" cy="150" r="9" fill="#747B7D" stroke="#fff" stroke-width="2"></circle><path d="M68 154 L76 146" stroke="#F9F8F5" stroke-width="2"></path></svg></div><div class="choix"><label><input type="radio" name="finition" checked=""> Bord net</label><label><input type="radio" name="finition"> Bord allégé</label></div><p class="net">« Je voudrais voir une ligne franche au bout de mes cheveux. »</p><p class="pique">« Je voudrais garder la longueur, mais adoucir les pointes. »</p></div></div></div>
 </section>
 
-<section class="compo compo-f6d41475" id="salon">
-<div class="suite"><div class="prestations"><div class="ligne" id="couleur"><h2>Couleur</h2><p>Vous voulez retrouver votre couleur ou en changer ? Une photo prise à la lumière du jour aide à montrer la nuance qui vous plaît.</p></div><div class="ligne" id="soins"><h2>Soins</h2><p>Après le shampoing, vos cheveux s’emmêlent plutôt près des racines ou sur les longueurs ? C’est un bon point de départ pour choisir un soin.</p></div></div><div class="adresse"><p class="numero" aria-hidden="true">19</p><div class="rue"><h2>Lazib Coiffure</h2><p>19 avenue Paul Vaillant Couturier<br>94250 Gentilly</p><p>Du lundi au samedi, de 9 h à 19 h.<br>Horaires à confirmer.</p><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=19%20avenue%20Paul%20Vaillant%20Couturier%2C%2094250%20Gentilly%2C%20France">Venir au salon</a></div></div></div>
+<section class="compo compo-9638d62e" id="salon">
+<div class="suite"><figure class="matiere" data-entre="pose"><img src="images/reflets.svg" alt="Gros plan sur des cheveux auburn lisses aux reflets lumineux" width="1280" height="719" loading="lazy"><figcaption>La lumière révèle la nuance avant la couleur.</figcaption></figure><div class="prestations"><p class="intro">Devant le miroir, on commence par regarder la matière.</p><div class="ligne" id="couleur"><h2>Couleur</h2><p>Vous voulez retrouver votre couleur ou en changer ? Une photo prise à la lumière du jour aide à montrer la nuance qui vous plaît.</p><a href="index.html#miroir">Comparer dans le miroir</a></div><div class="ligne" id="soins"><h2>Soins</h2><p>Après le shampoing, vos cheveux s’emmêlent plutôt près des racines ou sur les longueurs ? C’est un bon point de départ pour choisir un soin.</p><a href="index.html#ciseaux">Voir le geste de coupe</a></div></div><div class="adresse"><p class="numero" aria-hidden="true">19</p><div class="rue"><h2>Lazib Coiffure</h2><p>19 avenue Paul Vaillant Couturier<br>94250 Gentilly</p><p>Du lundi au samedi, de 9 h à 19 h.<br>Horaires à confirmer.</p><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=19%20avenue%20Paul%20Vaillant%20Couturier%2C%2094250%20Gentilly%2C%20France">Venir au salon</a></div></div></div>
 </section>
 
-<section class="compo compo-6cd5e8ed" id="miroir">
-<div class="miroir-scene" data-epingle=""><div class="cabine"><div class="reflet"><div class="cadre"><svg viewBox="0 0 360 410" fill="none" aria-hidden="true"><path d="M0 0H360V410H0Z" fill="#D9DAD6"></path><path d="M0 0H92L266 410H207Z" fill="#E9EAE6"></path><path d="M310 0H332L360 70V121Z" fill="#F4F2ED"></path><path d="M146 147H214L222 230Q230 245 275 256Q330 270 360 315V410H0V315Q30 270 85 256Q130 245 138 230Z" fill="#B97E60"></path><path d="M0 310Q24 275 86 255L126 239Q180 270 234 239L274 255Q336 275 360 310V410H0Z" fill="#171412"></path><path d="M126 239Q180 273 234 239L244 245Q183 289 116 245Z" fill="#39332F"></path><path d="M77 270Q112 313 110 410M284 270Q248 316 250 410M43 293Q80 346 70 410M318 293Q288 349 292 410" stroke="#39332F" stroke-width="2"></path><g class="masse"><path d="M180 29C108 29 84 80 85 140C87 201 67 246 77 337Q177 369 283 337C293 246 273 201 275 140C276 80 252 29 180 29Z" fill="#552516"></path><path d="M180 33C122 33 93 78 96 143C99 207 83 277 91 340Q177 360 270 339C276 266 259 208 264 143C268 78 238 33 180 33Z" fill="#8F4023"></path><path d="M176 35C116 48 117 106 114 165S95 278 109 345M184 35C244 48 243 106 246 165S265 278 251 345M170 40C127 80 142 124 128 195S122 291 130 352M190 40C233 80 218 124 232 195S238 291 230 352" stroke="#B85B30" stroke-width="12"></path><path d="M180 34C158 62 149 89 152 144S135 261 151 356M182 37C199 74 211 107 207 162S228 272 209 356M178 42C177 107 168 171 177 234S174 318 179 357" stroke="#713019" stroke-width="15"></path><path d="M161 41C113 60 106 112 104 165S84 280 98 345M199 41C247 60 254 112 256 165S276 280 262 345M165 48C135 88 135 116 139 170S120 281 140 355M195 48C225 88 225 116 221 170S240 281 220 355M174 52C154 100 171 155 161 215S158 317 166 355M186 52C206 100 189 155 199 215S202 317 194 355" stroke="#DC804B" stroke-width="2.5" stroke-linecap="round"></path><path d="M120 86Q105 121 110 159M239 86Q255 121 250 159M150 90Q143 130 149 163M211 90Q218 130 212 163M183 104Q179 153 186 182M113 218Q102 271 111 298M247 218Q258 271 249 298" stroke="#F4AD77" stroke-width="2" stroke-linecap="round"></path><g class="temoin"><path d="M176 102Q162 173 173 224T171 355" stroke="#A84D27" stroke-width="24"></path><path d="M170 105Q159 170 170 224T168 355M180 105Q169 170 180 224T178 355" stroke="#E98D54" stroke-width="2"></path><path d="M175 106Q164 170 175 224T173 355" stroke="#F9BC89" stroke-width="1"></path></g></g><g class="guide"><path d="M25 250H335" stroke="#171412" stroke-width="3" stroke-dasharray="5 5"></path><path d="M25 250H335" stroke="#F4F2ED" stroke-width="1.5" stroke-dasharray="5 5"></path><path d="M24 244V256M336 244V256" stroke="#A63D1D" stroke-width="3"></path></g><g class="peigne-miroir"><path d="M56 76Q56 70 63 70H300Q307 70 307 76V82H56Z" fill="#171412"></path><path d="M63 74H297" stroke="#716962" stroke-width="1.5"></path><path d="M59 80V111M65 80V105M71 80V105M77 80V105M83 80V105M89 80V105M95 80V105M101 80V105M107 80V105M113 80V105M119 80V105M125 80V105M131 80V105M137 80V105M143 80V105M149 80V105M155 80V105M161 80V105M167 80V105M173 80V105M179 80V105M185 80V105M191 80V105M197 80V105M203 80V105M209 80V105M215 80V105M221 80V105M227 80V105M233 80V105M239 80V105M245 80V105M251 80V105M257 80V105M263 80V105M269 80V105M275 80V105M281 80V105M287 80V105M293 80V105M299 80V105M305 80V111" stroke="#171412" stroke-width="3" stroke-linecap="round"></path></g></svg></div><p>Avant et après la coupe · Illustration</p></div><div class="conseil"><h2>Et de dos,<br>ça donne quoi ?</h2><div class="etapes-miroir" data-moments=""><p>Le peigne démêle la mèche pour voir où tombent les pointes.</p><p>Une première mèche sert de repère pour couper les suivantes.</p><p>Les épaules restent un bon repère, même quand on se retourne.</p></div><div class="longueurs" role="radiogroup" aria-label="Comparer les longueurs dans le miroir"><label><input type="radio" name="longueur-miroir" checked=""><span>Avant la coupe</span></label><label><input type="radio" name="longueur-miroir"><span>Sous les épaules</span></label><label><input type="radio" name="longueur-miroir"><span>Aux épaules</span></label><label><input type="radio" name="longueur-miroir"><span>Au-dessus des épaules</span></label></div><div class="phrase" aria-live="polite"><p class="initial">Choisissez une longueur pour voir la différence dans le miroir.</p><p class="dessous">« Je veux que mes cheveux dépassent encore les épaules une fois secs. »</p><p class="epaules">« Je voudrais que les pointes effleurent mes épaules au naturel. »</p><p class="dessus">« Je voudrais dégager les épaules tout en gardant la nuque couverte. »</p></div><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=19%20avenue%20Paul%20Vaillant%20Couturier%2C%2094250%20Gentilly%2C%20France">Venir au salon</a></div></div></div>
+<section class="compo compo-97104400" id="miroir">
+<div class="miroir-scene" data-epingle=""><div class="cabine"><div class="reflet"><div class="cadre"><svg viewBox="0 0 360 410" fill="none" aria-hidden="true"><path d="M0 0H360V410H0Z" fill="#D9DAD6"></path><path d="M0 0H92L266 410H207Z" fill="#E9EAE6"></path><path d="M310 0H332L360 70V121Z" fill="#F4F2ED"></path><path d="M146 147H214L222 230Q230 245 275 256Q330 270 360 315V410H0V315Q30 270 85 256Q130 245 138 230Z" fill="#B97E60"></path><path d="M0 310Q24 275 86 255L126 239Q180 270 234 239L274 255Q336 275 360 310V410H0Z" fill="#171412"></path><path d="M126 239Q180 273 234 239L244 245Q183 289 116 245Z" fill="#39332F"></path><path d="M77 270Q112 313 110 410M284 270Q248 316 250 410M43 293Q80 346 70 410M318 293Q288 349 292 410" stroke="#39332F" stroke-width="2"></path><g class="masse"><path d="M180 29C108 29 84 80 85 140C87 201 67 246 77 337Q177 369 283 337C293 246 273 201 275 140C276 80 252 29 180 29Z" fill="#552516"></path><path d="M180 33C122 33 93 78 96 143C99 207 83 277 91 340Q177 360 270 339C276 266 259 208 264 143C268 78 238 33 180 33Z" fill="#8F4023"></path><path d="M176 35C116 48 117 106 114 165S95 278 109 345M184 35C244 48 243 106 246 165S265 278 251 345M170 40C127 80 142 124 128 195S122 291 130 352M190 40C233 80 218 124 232 195S238 291 230 352" stroke="#B85B30" stroke-width="12"></path><path d="M161 41C113 60 106 112 104 165S84 280 98 345M199 41C247 60 254 112 256 165S276 280 262 345M165 48C135 88 135 116 139 170S120 281 140 355M195 48C225 88 225 116 221 170S240 281 220 355M174 52C154 100 171 155 161 215S158 317 166 355M186 52C206 100 189 155 199 215S202 317 194 355" stroke="#DC804B" stroke-width="2.5" stroke-linecap="round"></path><g class="temoin"><path d="M176 102Q162 173 173 224T171 355" stroke="#A84D27" stroke-width="24"></path><path d="M170 105Q159 170 170 224T168 355M180 105Q169 170 180 224T178 355" stroke="#E98D54" stroke-width="2"></path><path d="M175 106Q164 170 175 224T173 355" stroke="#F9BC89" stroke-width="1"></path></g></g><g class="guide"><path d="M25 250H335" stroke="#171412" stroke-width="3" stroke-dasharray="5 5"></path><path d="M25 250H335" stroke="#F4F2ED" stroke-width="1.5" stroke-dasharray="5 5"></path><path d="M24 244V256M336 244V256" stroke="#A63D1D" stroke-width="3"></path></g></svg></div><p>Avant et après la coupe · Illustration</p></div><div class="conseil"><h2>Et de dos,<br>ça donne quoi ?</h2><p>Le miroir aide à choisir une longueur que l’on pourra expliquer au salon.</p><div class="longueurs" role="radiogroup" aria-label="Comparer les longueurs dans le miroir"><label><input type="radio" name="longueur-miroir" checked=""><span>Avant la coupe</span></label><label><input type="radio" name="longueur-miroir"><span>Sous les épaules</span></label><label><input type="radio" name="longueur-miroir"><span>Aux épaules</span></label><label><input type="radio" name="longueur-miroir"><span>Au-dessus des épaules</span></label></div><div class="phrase" aria-live="polite"><p class="initial">Choisissez une longueur pour voir la différence dans le miroir.</p><p class="dessous">« Je veux que mes cheveux dépassent encore les épaules une fois secs. »</p><p class="epaules">« Je voudrais que les pointes effleurent mes épaules au naturel. »</p><p class="dessus">« Je voudrais dégager les épaules tout en gardant la nuque couverte. »</p></div><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=19%20avenue%20Paul%20Vaillant%20Couturier%2C%2094250%20Gentilly%2C%20France">Venir au salon</a></div></div></div>
 </section>
 </main>
 <footer class="site-footer nuit"><div class="wrap">
