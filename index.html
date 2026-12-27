@@ -11,169 +11,234 @@
 <script src="kit.js" defer blocking="render"></script>
 <link rel="stylesheet" href="biblio/bouton-lame.css">
 <style>
-.compo-a5bcabb6 { background: #E3E4E0; color: #171412; overflow: hidden; }
-.compo-a5bcabb6 .poster { position: relative; isolation: isolate; min-height: clamp(690px,92svh,1120px); display: flex; flex-direction: column; padding: 22px 5vw 26px; box-sizing: border-box; }
-.compo-a5bcabb6 .portrait { margin: 0; position: absolute; inset: 0 30% 0 0; z-index: -2; overflow: hidden; background: #42231B; }
-.compo-a5bcabb6 .portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 54% 44%; display: block; }
-.compo-a5bcabb6 .portrait:after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg,rgba(20,11,6,.65),rgba(23,13,8,.12) 43%,rgba(20,10,5,.08) 66%,rgba(20,10,5,.72)); }
-.compo-a5bcabb6 .entete, .compo-a5bcabb6 .bas { display: flex; align-items: center; justify-content: space-between; position: relative; z-index: 3; gap: 12px; }
-.compo-a5bcabb6 .entete p, .compo-a5bcabb6 .bas p, .compo-a5bcabb6 .observation p { margin: 0; font: 500 clamp(13px,1.05vw,18px)/1.35 var(--corps); }
-.compo-a5bcabb6 .entete p, .compo-a5bcabb6 .bas p { color: #fff; }
-.compo-a5bcabb6 .services { display: flex; gap: 12px; background: #E3E4E0; padding: 10px 0 10px 12px; }
-.compo-a5bcabb6 .services a { font: 600 13px/1.2 var(--corps); color: #171412; text-decoration: underline; text-underline-offset: 5px; }
-.compo-a5bcabb6 .poster h1 { font: 400 clamp(67px,15.1vw,205px)/.9 var(--titre); letter-spacing: -.018em; text-transform: uppercase; margin: 27px 0 0; color: #fff; position: relative; z-index: 1; width: max-content; max-width: 100%; text-shadow: 0 2px 18px #28150c55; }
-.compo-a5bcabb6 .experience { position: relative; margin: 12px -5vw 18px auto; width: 72%; min-height: 325px; flex: 1; background: #E3E4E0; display: flex; flex-direction: column; justify-content: flex-end; padding: 0 5vw 16px 18px; box-sizing: border-box; }
-.compo-a5bcabb6 .dessin { position: absolute; inset: 0 0 106px; overflow: hidden; }
-.compo-a5bcabb6 .fibre { position: absolute; top: -4%; height: 100%; left: 15%; width: 50%; transform-origin: 50% 0; }
-.compo-a5bcabb6 .fibre svg { display: block; width: 100%; height: 100%; overflow: visible; }
-.compo-a5bcabb6 .spirale { transform-origin: 50% 0; transform: scale(1,.68); transition: transform .65s cubic-bezier(.2,1.5,.4,1); }
-.compo-a5bcabb6 .pinces { position: absolute; right: 0; top: 55%; width: 64%; transition: transform .65s cubic-bezier(.2,1.5,.4,1); }
-.compo-a5bcabb6 .pinces svg { display: block; width: 100%; height: auto; }
-.compo-a5bcabb6 .repere { position: absolute; top: 62%; width: 100%; border-top: 1px dashed #795748; }
-.compo-a5bcabb6 .repere span { position: absolute; left: 7px; top: 5px; font: 500 11px/1.2 var(--corps); color: #60351E; }
-.compo-a5bcabb6 .experience:has(input:checked) .spirale { transform: scale(.43,.98); transition: transform .48s ease-in-out; }
-.compo-a5bcabb6 .experience:has(input:checked) .pinces { transform: translateY(110%); transition: transform .48s ease-in-out; }
-.compo-a5bcabb6 .commande { position: relative; display: flex; align-items: center; gap: 10px; min-height: 46px; border-block: 1px solid #171412; cursor: pointer; font: 600 15px/1.2 var(--corps); z-index: 2; }
-.compo-a5bcabb6 .commande input { appearance: none; display: block; margin: 0; width: 21px; height: 21px; border: 1px solid currentColor; border-radius: 50%; background: transparent; flex: none; }
-.compo-a5bcabb6 .commande input:checked { background: #A63D1D; box-shadow: inset 0 0 0 4px #E3E4E0; }
-.compo-a5bcabb6 .commande:focus-within { outline: 3px solid #A63D1D; outline-offset: 3px; }
-.compo-a5bcabb6 .lacher, .compo-a5bcabb6 .tension, .compo-a5bcabb6 .experience:has(input:checked) .tendre, .compo-a5bcabb6 .experience:has(input:checked) .repos { display: none; }
-.compo-a5bcabb6 .experience:has(input:checked) .lacher, .compo-a5bcabb6 .experience:has(input:checked) .tension { display: block; }
-.compo-a5bcabb6 .observation { min-height: 43px; margin-top: 10px; max-width: 29ch; }
-.compo-a5bcabb6 .observation p { font-size: 13px; }
-.compo-a5bcabb6 .bas .btn { background: #A63D1D; color: #fff; white-space: nowrap; font-size: 14px; padding: 15px 16px; }
-.compo-a5bcabb6 .bas p { font-size: 12px; max-width: 46%; }
-@media(min-width:52rem) { .compo-a5bcabb6 .poster { padding: 3vw 4vw; min-height: clamp(710px,92svh,1220px); }
-.compo-a5bcabb6 .portrait { right: 34%; }
-.compo-a5bcabb6 .entete { align-items: flex-start; }
-.compo-a5bcabb6 .services { gap: clamp(18px,2.2vw,52px); padding: 0; }
-.compo-a5bcabb6 .services a { font-size: clamp(15px,1.15vw,22px); }
-.compo-a5bcabb6 .poster h1 { font-size: clamp(104px,12.3vw,310px); margin-top: auto; margin-bottom: auto; line-height: .87; }
-.compo-a5bcabb6 .experience { position: absolute; inset: 0 0 0 auto; width: 34%; min-height: 0; margin: 0; padding: 0 4vw clamp(110px,15svh,180px) 3vw; background: transparent; }
-.compo-a5bcabb6 .dessin { inset: 11% 0 32%; overflow: visible; }
-.compo-a5bcabb6 .fibre { left: 15%; width: 48%; }
-.compo-a5bcabb6 .pinces { width: 63%; top: 57%; }
-.compo-a5bcabb6 .repere { top: 62%; }
-.compo-a5bcabb6 .repere span { left: 9%; font-size: 13px; }
-.compo-a5bcabb6 .commande { font-size: clamp(18px,1.5vw,28px); min-height: 60px; }
-.compo-a5bcabb6 .observation { max-width: 32ch; min-height: 3.5em; }
-.compo-a5bcabb6 .observation p { font-size: clamp(15px,1.1vw,21px); }
-.compo-a5bcabb6 .bas p { font-size: clamp(15px,1.05vw,20px); }
-.compo-a5bcabb6 .bas .btn { font-size: 17px; padding: 18px 26px; } }
-@media(max-width:360px) { .compo-a5bcabb6 .services { gap: 8px; }
-.compo-a5bcabb6 .services a, .compo-a5bcabb6 .entete p { font-size: 11px; }
-.compo-a5bcabb6 .poster h1 { font-size: 14.8vw; }
-.compo-a5bcabb6 .bas .btn { padding: 14px 10px; font-size: 13px; } }
-@media(prefers-reduced-motion:reduce) { .compo-a5bcabb6 .spirale, .compo-a5bcabb6 .pinces { transition: none!important; } }
-@media (prefers-reduced-motion: reduce) { .compo-a5bcabb6, .compo-a5bcabb6 *, .compo-a5bcabb6 *::before, .compo-a5bcabb6 *::after { animation: none !important; transition: none !important; } }
-.compo-f2b2d778 { background: #171412; color: #F4F2ED; overflow: hidden; }
-.compo-f2b2d778 .coupe { display: grid; min-height: 88svh; }
-.compo-f2b2d778 .coupe figure { margin: 0; position: relative; min-height: 34svh; }
-.compo-f2b2d778 .coupe figure img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
-.compo-f2b2d778 .atelier { padding: 34px 6vw 48px; display: flex; flex-direction: column; justify-content: center; }
-.compo-f2b2d778 .atelier p { margin: 0; max-width: 39ch; font: 400 clamp(16px,1.25vw,23px)/1.45 var(--corps); color: #F4F2ED; }
-.compo-f2b2d778 .atelier .legende { font-size: 14px; color: #E4A181; }
-.compo-f2b2d778 .atelier h2 { margin: 18px 0 20px; font: 400 clamp(82px,18vw,190px)/.85 var(--titre); letter-spacing: -.01em; text-transform: uppercase; color: #F4F2ED; }
-.compo-f2b2d778 .essai { margin-top: 26px; max-width: 630px; }
-.compo-f2b2d778 .echantillon { position: relative; height: clamp(155px,22svh,270px); overflow: hidden; background: #28231F; }
-.compo-f2b2d778 .cheveux { position: absolute; inset: 0 14% 24% 10%; background: repeating-linear-gradient(88deg,#52220F 0 1px,#AA512D 2px 3px,#79391F 4px 5px,#D27A47 6px,#713015 7px 9px),linear-gradient(#602B18,#BE6034); clip-path: polygon(0 0,100% 0,100% 98%,92% 98%,88% 98%,84% 98%,76% 98%,70% 98%,64% 98%,58% 98%,49% 98%,43% 98%,39% 98%,31% 98%,25% 98%,21% 98%,13% 98%,8% 98%,0 98%); transition: clip-path .45s ease .15s; }
-.compo-f2b2d778 .outil { position: absolute; height: 86%; width: auto; bottom: -36%; left: 48%; transform: rotate(80deg); transform-origin: 45% 55%; transition: transform .45s ease; }
-.compo-f2b2d778 .lame-a, .compo-f2b2d778 .lame-b { transform-origin: 72px 150px; transition: transform .35s ease .15s; }
-.compo-f2b2d778 .essai:has(input[value=pique]:checked) .outil { transform: rotate(8deg); }
-.compo-f2b2d778 .essai:has(input[value=pique]:checked) .lame-a { transform: rotate(9deg); }
-.compo-f2b2d778 .essai:has(input[value=pique]:checked) .lame-b { transform: rotate(-9deg); }
-.compo-f2b2d778 .essai:has(input[value=pique]:checked) .cheveux { clip-path: polygon(0 0,100% 0,100% 96%,92% 89%,88% 98%,84% 85%,76% 97%,70% 89%,64% 96%,58% 82%,49% 99%,43% 88%,39% 95%,31% 85%,25% 98%,21% 91%,13% 98%,8% 87%,0 98%); }
-.compo-f2b2d778 .choix { display: flex; flex-wrap: wrap; gap: 12px 28px; border-bottom: 1px solid #726963; margin-bottom: 19px; }
-.compo-f2b2d778 .choix label { display: flex; align-items: center; gap: 8px; min-height: 58px; cursor: pointer; font: 500 16px/1.2 var(--corps); }
-.compo-f2b2d778 .choix input { accent-color: #DC804B; width: 18px; height: 18px; margin: 0; }
-.compo-f2b2d778 .essai .pique, .compo-f2b2d778 .essai:has(input[value=pique]:checked) .net { display: none; }
-.compo-f2b2d778 .essai:has(input[value=pique]:checked) .pique { display: block; }
-.compo-f2b2d778 .essai .net, .compo-f2b2d778 .essai .pique { color: #EFC7B1; min-height: 3em; }
-@media(min-width:52rem) { .compo-f2b2d778 .coupe { grid-template-columns: 54% 46%; min-height: 96svh; }
-.compo-f2b2d778 .coupe figure { min-height: 100%; }
-.compo-f2b2d778 .atelier { padding: 5vw 4vw; }
-.compo-f2b2d778 .atelier h2 { font-size: clamp(94px,10vw,225px); }
-.compo-f2b2d778 .echantillon { height: clamp(180px,24svh,330px); } }
-@media(prefers-reduced-motion:reduce) { .compo-f2b2d778 .outil, .compo-f2b2d778 .cheveux, .compo-f2b2d778 .lame-a, .compo-f2b2d778 .lame-b { transition: none; } }
-@media (prefers-reduced-motion: reduce) { .compo-f2b2d778, .compo-f2b2d778 *, .compo-f2b2d778 *::before, .compo-f2b2d778 *::after { animation: none !important; transition: none !important; } }
-.compo-9638d62e { background: #F4F2ED; color: #171412; overflow: hidden; }
-.compo-9638d62e .suite { display: grid; min-height: 100svh; }
-.compo-9638d62e .matiere { position: relative; margin: 0; min-height: 48svh; background: #3B2119; overflow: hidden; }
-.compo-9638d62e .matiere img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; filter: saturate(.95) contrast(1.05); }
-.compo-9638d62e .matiere:after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg,transparent 45%,rgba(23,20,18,.72)); }
-.compo-9638d62e .matiere figcaption { position: absolute; z-index: 1; left: 6vw; bottom: 24px; max-width: 22ch; color: #F4F2ED; font: 500 clamp(16px,1.25vw,23px)/1.25 var(--corps); }
-.compo-9638d62e .prestations { padding: 44px 6vw 54px; display: flex; flex-direction: column; justify-content: center; gap: 30px; }
-.compo-9638d62e .intro { margin: 0 0 4px; max-width: 28ch; font: 500 clamp(18px,1.5vw,27px)/1.25 var(--corps); color: #A63D1D; }
-.compo-9638d62e .ligne { border-top: 1px solid #A7A49E; padding-top: 16px; scroll-margin-top: 100px; }
-.compo-9638d62e .ligne h2, .compo-9638d62e .rue h2 { margin: 0; font: 400 clamp(68px,16vw,190px)/.9 var(--titre); letter-spacing: -.015em; color: #171412; text-transform: uppercase; }
-.compo-9638d62e .ligne p, .compo-9638d62e .rue p { max-width: 37ch; font: 400 clamp(16px,1.2vw,22px)/1.45 var(--corps); margin: 12px 0 0; }
-.compo-9638d62e .ligne a { display: inline-block; margin-top: 14px; color: #A63D1D; font: 600 15px/1.2 var(--corps); text-decoration: underline; text-underline-offset: 5px; }
-.compo-9638d62e .adresse { position: relative; display: flex; flex-direction: column; justify-content: space-between; background: #A63D1D; color: #fff; padding: 25px 6vw 54px; overflow: hidden; isolation: isolate; }
-.compo-9638d62e .adresse .numero { font: 400 clamp(210px,66vw,600px)/.84 var(--titre); margin: -.055em 0 26px; letter-spacing: -.035em; color: #F4F2ED; }
-.compo-9638d62e .rue h2 { color: #fff; font-size: clamp(46px,9vw,100px); }
-.compo-9638d62e .rue p { color: #fff; }
-.compo-9638d62e .rue .btn { display: inline-flex; background: #F4F2ED; color: #171412; margin-top: 28px; padding: 17px 24px; }
-@media(min-width:52rem) { .compo-9638d62e .suite { grid-template-columns: 30% 38% 32%; min-height: 88svh; }
-.compo-9638d62e .matiere { min-height: 100%; }
-.compo-9638d62e .matiere figcaption { left: 2.5vw; bottom: 3vw; }
-.compo-9638d62e .prestations { padding: 5vw 4vw; gap: 3.5vw; }
-.compo-9638d62e .intro { font-size: clamp(19px,1.35vw,26px); }
-.compo-9638d62e .ligne h2 { font-size: clamp(78px,8vw,170px); }
-.compo-9638d62e .ligne p { max-width: 29ch; }
-.compo-9638d62e .adresse { padding: 4vw 3.5vw; }
-.compo-9638d62e .adresse .numero { font-size: clamp(240px,25vw,560px); }
-.compo-9638d62e .rue h2 { font-size: clamp(52px,4.2vw,100px); } }
-@media(max-width:51.99rem) and (max-height:740px) { .compo-9638d62e .matiere { min-height: 37svh; }
-.compo-9638d62e .prestations { padding-block: 30px; gap: 22px; }
-.compo-9638d62e .ligne h2 { font-size: clamp(58px,15vw,110px); }
-.compo-9638d62e .ligne p { font-size: 15px; }
-.compo-9638d62e .adresse { padding-block: 20px 38px; } }
-@media (prefers-reduced-motion: reduce) { .compo-9638d62e, .compo-9638d62e *, .compo-9638d62e *::before, .compo-9638d62e *::after { animation: none !important; transition: none !important; } }
-.compo-97104400 { background: #E3E4E0; color: #171412; }
-.compo-97104400 .miroir-scene { display: grid; align-items: center; box-sizing: border-box; padding: clamp(14px,3svh,42px) 6vw; }
-.compo-97104400 .cabine { display: grid; align-items: center; gap: clamp(12px,2svh,26px); width: 100%; max-width: 2100px; margin-inline: auto; }
-.compo-97104400 .reflet { margin: 0; width: min(100%,30svh); justify-self: center; }
-.compo-97104400 .cadre { border-radius: 50% 50% 5px 5px / 42% 42% 5px 5px; background: linear-gradient(110deg,#777A78,#FAFAF7 23%,#999E9C 48%,#F8F9F6 74%,#777A78); padding: 6px; box-shadow: 0 10px 22px #17141220; }
-.compo-97104400 .cadre svg { display: block; width: 100%; height: auto; border-radius: inherit; overflow: hidden; }
-.compo-97104400 .masse { clip-path: inset(0 0 0 0); transition: clip-path .58s cubic-bezier(.22,.75,.2,1); }
-.compo-97104400 .guide { opacity: 1; transform: translateY(105px); transition: transform .58s cubic-bezier(.22,.75,.2,1),opacity .25s; }
-.compo-97104400 .cabine:has(input[value=dessous]:checked) .masse { clip-path: inset(0 0 29% 0); }
-.compo-97104400 .cabine:has(input[value=epaules]:checked) .masse { clip-path: inset(0 0 39% 0); }
-.compo-97104400 .cabine:has(input[value=dessus]:checked) .masse { clip-path: inset(0 0 48% 0); }
-.compo-97104400 .cabine:has(input[value=dessous]:checked) .guide { transform: translateY(41px); }
-.compo-97104400 .cabine:has(input[value=epaules]:checked) .guide { transform: translateY(0); }
-.compo-97104400 .cabine:has(input[value=dessus]:checked) .guide { transform: translateY(-37px); }
-.compo-97104400 .reflet p { margin: 8px 0 0; font: 400 12px/1.3 var(--corps); color: #554C46; }
-.compo-97104400 .conseil { min-width: 0; max-width: 690px; }
-.compo-97104400 .conseil h2 { margin: 0 0 10px; font: 400 clamp(38px,10.8vw,80px)/.94 var(--titre); letter-spacing: -.015em; text-transform: uppercase; color: #171412; }
-.compo-97104400 .conseil>p { margin: 0; max-width: 39ch; font: 400 clamp(15px,1.2vw,22px)/1.38 var(--corps); }
-.compo-97104400 .longueurs { margin: 13px 0 12px; border-top: 1px solid #A8A8A2; }
-.compo-97104400 .longueurs label { display: flex; align-items: center; gap: 12px; min-height: 44px; border-bottom: 1px solid #A8A8A2; cursor: pointer; font: 500 clamp(15px,1.2vw,22px)/1.3 var(--corps); transition: color .2s; }
-.compo-97104400 .longueurs label:hover, .compo-97104400 .longueurs label:has(input:checked) { color: #873018; }
-.compo-97104400 .longueurs input { accent-color: #A63D1D; width: 18px; height: 18px; margin: 0; flex: none; }
-.compo-97104400 .longueurs label:focus-within { outline: 3px solid #A63D1D; outline-offset: 2px; }
-.compo-97104400 .phrase { min-height: 3.8em; color: #733019; }
-.compo-97104400 .phrase p { display: none; }
-.compo-97104400 .cabine:has(input[value=avant]:checked) .initial, .compo-97104400 .cabine:has(input[value=dessous]:checked) .dessous, .compo-97104400 .cabine:has(input[value=epaules]:checked) .epaules, .compo-97104400 .cabine:has(input[value=dessus]:checked) .dessus { display: block; }
-.compo-97104400 .conseil .btn { display: inline-flex; align-items: center; justify-content: center; background: #A63D1D; color: #fff; padding: 14px 22px; margin-top: 8px; font: 600 16px/1.2 var(--corps); }
-@media(min-width:52rem) { .compo-97104400 .miroir-scene { padding: 4svh 6vw; min-height: 88svh; }
-.compo-97104400 .cabine { grid-template-columns: 48% 1fr; gap: 7vw; }
-.compo-97104400 .reflet { width: min(100%,65svh); }
-.compo-97104400 .cadre { padding: clamp(7px,.75vw,16px); }
-.compo-97104400 .reflet p { font-size: clamp(13px,1vw,18px); margin-top: 14px; }
-.compo-97104400 .conseil h2 { font-size: clamp(58px,6.5vw,150px); margin-bottom: 22px; }
-.compo-97104400 .longueurs { margin: 24px 0 20px; }
-.compo-97104400 .longueurs label { min-height: clamp(48px,6.3svh,76px); }
-.compo-97104400 .phrase { min-height: 4em; }
-.compo-97104400 .conseil .btn { padding: 17px 26px; margin-top: 14px; } }
-@media(max-width:51.99rem) and (max-height:740px) { .compo-97104400 .reflet { width: min(100%,23svh); }
-.compo-97104400 .conseil h2 { font-size: clamp(32px,9vw,48px); }
-.compo-97104400 .conseil>p { font-size: 14px; }
-.compo-97104400 .longueurs { margin: 9px 0; }
-.compo-97104400 .phrase { min-height: 3em; }
-.compo-97104400 .miroir-scene { padding-block: 12px; } }
-@media(prefers-reduced-motion:reduce) { .compo-97104400 .masse, .compo-97104400 .guide, .compo-97104400 .longueurs label { transition: none; } }
-@media (prefers-reduced-motion: reduce) { .compo-97104400, .compo-97104400 *, .compo-97104400 *::before, .compo-97104400 *::after { animation: none !important; transition: none !important; } }
+.compo-cd89e5a0 { background: #171412; color: #fff; overflow: hidden; }
+.compo-cd89e5a0 .poster { position: relative; isolation: isolate; display: grid; max-width: 1640px; margin: auto; min-height: calc(100svh - 116px); background: #171412; }
+.compo-cd89e5a0 .portrait { position: absolute; inset: 0 auto 0 0; width: min(100%,989px); max-height: 1280px; margin: 0; z-index: -1; overflow: hidden; }
+.compo-cd89e5a0 .portrait img { display: block; width: 100%; height: 100%; max-width: 989px; max-height: 1280px; object-fit: cover; object-position: 48% 44%; }
+.compo-cd89e5a0 .portrait:after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg,#17141210 15%,#17141260 46%,#100B08EC 100%); }
+.compo-cd89e5a0 .experience { width: 63%; margin-left: auto; align-self: start; background: #E3E4E0; color: #171412; position: relative; padding: 0 0 12px; box-sizing: border-box; border-radius: 0 0 0 38px; overflow: hidden; }
+.compo-cd89e5a0 .prise { display: block; position: relative; cursor: grab; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.compo-cd89e5a0 .prise:active { cursor: grabbing; }
+.compo-cd89e5a0 .prise input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.compo-cd89e5a0 .prise:focus-within { outline: 3px solid #A63D1D; outline-offset: -4px; }
+.compo-cd89e5a0 .dessin { display: block; height: clamp(168px,32svh,340px); width: 100%; transform-origin: 50% 0; touch-action: pan-x; }
+.compo-cd89e5a0 .dessin svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.compo-cd89e5a0 .boucle { transform-origin: 135px 0; transition: transform .56s cubic-bezier(.17,1.55,.34,1); }
+.compo-cd89e5a0 .doigts { transition: transform .56s cubic-bezier(.17,1.55,.34,1); }
+.compo-cd89e5a0 .prise:active .boucle, .compo-cd89e5a0 .prise:has(input:focus-visible:checked) .boucle { transform: scale(.39,1.42); transition: transform .34s ease-out; animation: none; }
+.compo-cd89e5a0 .prise:active .doigts, .compo-cd89e5a0 .prise:has(input:focus-visible:checked) .doigts { transform: translateY(110px); transition: transform .34s ease-out; animation: none; }
+.compo-cd89e5a0 .instruction, .compo-cd89e5a0 .observation { display: block; margin: 0 16px 0 20px; font: 500 14px/1.28 var(--corps); }
+.compo-cd89e5a0 .instruction { padding: 9px 0; border-block: 1px solid #937E73; color: #7C2F17; min-height: 32px; display: flex; align-items: center; }
+.compo-cd89e5a0 .observation { margin-top: 9px; min-height: 2.6em; }
+.compo-cd89e5a0 .observation p { margin: 0; }
+.compo-cd89e5a0 .tenue, .compo-cd89e5a0 .tension, .compo-cd89e5a0 .prise:active .libre, .compo-cd89e5a0 .experience:has(.prise:active) .repos, .compo-cd89e5a0 .prise:has(input:focus-visible:checked) .libre, .compo-cd89e5a0 .experience:has(input:focus-visible:checked) .repos { display: none; }
+.compo-cd89e5a0 .prise:active .tenue, .compo-cd89e5a0 .experience:has(.prise:active) .tension, .compo-cd89e5a0 .prise:has(input:focus-visible:checked) .tenue, .compo-cd89e5a0 .experience:has(input:focus-visible:checked) .tension { display: block; }
+.compo-cd89e5a0 .lecture { align-self: end; padding: 18px 5vw 24px; box-sizing: border-box; min-width: 0; }
+.compo-cd89e5a0 .question p, .compo-cd89e5a0 .bas p { margin: 0; font: 500 clamp(14px,1.15vw,19px)/1.35 var(--corps); color: #fff; }
+.compo-cd89e5a0 .question h1 { font: 400 clamp(56px,15.3vw,110px)/.91 var(--titre); text-transform: uppercase; letter-spacing: -.012em; margin: 10px 0 12px; color: #fff; }
+.compo-cd89e5a0 .services { display: flex; gap: 22px; align-items: center; margin-bottom: 17px; }
+.compo-cd89e5a0 .services a { font: 500 15px/1.4 var(--corps); color: #fff; text-underline-offset: 4px; text-decoration: underline; }
+.compo-cd89e5a0 .bas { display: flex; gap: 12px; align-items: center; justify-content: space-between; max-width: 660px; }
+.compo-cd89e5a0 .bas p { font-size: 13px; }
+.compo-cd89e5a0 .bas .btn { background: #A63D1D; color: #fff; flex: none; white-space: nowrap; padding: 14px 15px; font-size: 14px; }
+@keyframes compo-cd89e5a0-essayerBoucle { 0%,100% { transform: scale(1,1); } 40%,57% { transform: scale(.39,1.42); } }
+@keyframes compo-cd89e5a0-essayerDoigts { 0%,100% { transform: translateY(0); } 40%,57% { transform: translateY(110px); } }
+@keyframes compo-cd89e5a0-lireQuestion { 0%,63% { opacity: 0; transform: translateY(12px); } 100% { opacity: 1; transform: translateY(0); } }
+@media(prefers-reduced-motion:no-preference) { .compo-cd89e5a0 .boucle { animation: compo-cd89e5a0-essayerBoucle 1.35s ease-in-out; }
+.compo-cd89e5a0 .doigts { animation: compo-cd89e5a0-essayerDoigts 1.35s ease-in-out; }
+.compo-cd89e5a0 .question h1 { animation: compo-cd89e5a0-lireQuestion 1.55s ease-out; } }
+@media(min-width:52rem) { .compo-cd89e5a0 .poster { grid-template-columns: 60% 40%; min-height: min(calc(100svh - 114px),1060px); align-items: stretch; }
+.compo-cd89e5a0 .portrait { width: 60%; height: 100%; }
+.compo-cd89e5a0 .portrait:after { background: linear-gradient(90deg,#100B08B0,#100B0810),linear-gradient(0deg,#100B08BF,transparent 55%); }
+.compo-cd89e5a0 .experience { grid-column: 2; grid-row: 1; width: 100%; height: 100%; border-radius: 0; align-self: stretch; display: flex; flex-direction: column; justify-content: center; padding: 18px 0 30px; }
+.compo-cd89e5a0 .dessin { height: clamp(310px,54svh,660px); }
+.compo-cd89e5a0 .instruction, .compo-cd89e5a0 .observation { margin-inline: 10%; font-size: clamp(16px,1.3vw,21px); }
+.compo-cd89e5a0 .instruction { min-height: 48px; }
+.compo-cd89e5a0 .observation { margin-top: 15px; }
+.compo-cd89e5a0 .lecture { grid-column: 1; grid-row: 1; align-self: stretch; display: flex; flex-direction: column; justify-content: center; padding: clamp(28px,4vw,70px); }
+.compo-cd89e5a0 .question { margin-block: auto; }
+.compo-cd89e5a0 .question h1 { font-size: clamp(88px,11.4vw,185px); margin-top: 18px; }
+.compo-cd89e5a0 .question p { font-size: clamp(17px,1.5vw,24px); }
+.compo-cd89e5a0 .services { margin: 18px 0 28px; gap: 30px; }
+.compo-cd89e5a0 .services a, .compo-cd89e5a0 .bas p { font-size: clamp(15px,1.25vw,20px); }
+.compo-cd89e5a0 .bas .btn { padding: 17px 23px; font-size: 16px; } }
+@media(max-width:51.99rem) and (max-height:740px) { .compo-cd89e5a0 .dessin { height: 25svh; }
+.compo-cd89e5a0 .experience { width: 65%; padding-bottom: 8px; }
+.compo-cd89e5a0 .instruction, .compo-cd89e5a0 .observation { font-size: 13px; }
+.compo-cd89e5a0 .instruction { padding: 5px 0; }
+.compo-cd89e5a0 .observation { margin-top: 6px; }
+.compo-cd89e5a0 .lecture { padding-block: 12px 16px; }
+.compo-cd89e5a0 .question h1 { font-size: 13.8vw; margin-block: 7px; }
+.compo-cd89e5a0 .services { margin-bottom: 12px; }
+.compo-cd89e5a0 .bas p { font-size: 12px; }
+.compo-cd89e5a0 .bas .btn { padding: 13px 11px; font-size: 13px; } }
+@media(prefers-reduced-motion:reduce) { .compo-cd89e5a0 .boucle, .compo-cd89e5a0 .doigts { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .compo-cd89e5a0, .compo-cd89e5a0 *, .compo-cd89e5a0 *::before, .compo-cd89e5a0 *::after { animation: none !important; transition: none !important; } }
+.compo-2121caea { background: #171412; color: #F4F2ED; overflow: hidden; }
+.compo-2121caea .coupe { display: grid; max-width: 1880px; margin: auto; align-items: center; }
+.compo-2121caea .coupe figure { margin: 0; position: relative; height: clamp(215px,36svh,530px); overflow: hidden; }
+.compo-2121caea .coupe figure img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 51% 50%; max-width: 1280px; max-height: 853px; }
+.compo-2121caea .atelier { padding: 32px 6vw 46px; min-width: 0; }
+.compo-2121caea .atelier p { margin: 0; max-width: 39ch; font: 400 clamp(16px,1.25vw,22px)/1.45 var(--corps); color: #F4F2ED; }
+.compo-2121caea .atelier .legende { font-size: 15px; color: #ECA886; }
+.compo-2121caea .atelier h2 { margin: 13px 0 17px; font: 400 clamp(72px,17vw,142px)/.88 var(--titre); color: #F4F2ED; text-transform: uppercase; }
+.compo-2121caea .essai { margin-top: 24px; max-width: 620px; }
+.compo-2121caea .echantillon { position: relative; height: clamp(176px,25svh,310px); overflow: hidden; view-timeline-name: --couper; view-timeline-axis: block; }
+.compo-2121caea .cheveux, .compo-2121caea .pointes { position: absolute; inset: 0 12% 30% 12%; background: linear-gradient(104deg,#29120977,transparent 31%,#FFD3A831 48%,transparent 67%,#2D100979),repeating-linear-gradient(88deg,#4E210F 0 1px,#AE512A 2px 3px,#733319 4px 5px,#DA8048 6px,#813619 7px 9px); transform-origin: top; transition: clip-path .45s ease,transform .45s ease; }
+.compo-2121caea .cheveux { clip-path: polygon(0 0,100% 0,100% 100%,94% 100%,88% 100%,82% 100%,76% 100%,70% 100%,64% 100%,58% 100%,52% 100%,46% 100%,40% 100%,34% 100%,28% 100%,22% 100%,16% 100%,10% 100%,5% 100%,0 100%); }
+.compo-2121caea .pointes { inset: 70% 12% 6% 12%; clip-path: inset(0 100% 0 0); }
+.compo-2121caea .essai:has(.leger:checked) .cheveux { clip-path: polygon(0 0,100% 0,100% 74%,94% 92%,88% 78%,82% 98%,76% 84%,70% 95%,64% 79%,58% 98%,52% 85%,46% 100%,40% 78%,34% 96%,28% 84%,22% 97%,16% 76%,10% 91%,5% 74%,0 86%); }
+.compo-2121caea .essai:has(.leger:checked) .cheveux:after { content: ''; position: absolute; inset: 60% 0 0; background: linear-gradient(transparent,#1714128C); }
+.compo-2121caea .passage { position: absolute; top: 70%; left: 44%; width: 52%; transform: translateY(-50%); transform-origin: 36.54% 50%; }
+.compo-2121caea .outil { width: 100%; height: auto; display: block; overflow: visible; transform-origin: 36.54% 50%; transition: transform .45s ease; }
+.compo-2121caea .lame-a, .compo-2121caea .lame-b { transform-origin: 95px 55px; }
+.compo-2121caea .essai:has(.leger:checked) .outil { transform: rotate(-46deg) scale(.79); }
+.compo-2121caea .choix { display: flex; flex-wrap: wrap; gap: 8px 28px; border-bottom: 1px solid #726963; margin-bottom: 16px; }
+.compo-2121caea .choix label { display: flex; align-items: center; gap: 9px; min-height: 52px; cursor: pointer; font: 500 16px/1.2 var(--corps); }
+.compo-2121caea .choix label:has(input:checked) { color: #FFC39D; }
+.compo-2121caea .choix input { accent-color: #DB7745; width: 19px; height: 19px; margin: 0; }
+.compo-2121caea .choix label:focus-within { outline: 2px solid #FFC39D; outline-offset: 3px; }
+.compo-2121caea .pique, .compo-2121caea .essai:has(.leger:checked) .net { display: none; }
+.compo-2121caea .essai:has(.leger:checked) .pique { display: block; }
+.compo-2121caea .parole { min-height: 4em; }
+.compo-2121caea .parole p { color: #EFC7B1; }
+@keyframes compo-2121caea-passageLames { from { transform: translate(-105%,-50%); } to { transform: translate(0,-50%); } }
+@keyframes compo-2121caea-ouvrirLameA { 0%,32%,65%,100% { transform: rotate(0); } 16%,48%,82% { transform: rotate(6deg); } }
+@keyframes compo-2121caea-ouvrirLameB { 0%,32%,65%,100% { transform: rotate(0); } 16%,48%,82% { transform: rotate(-6deg); } }
+@keyframes compo-2121caea-couperPointes { from { clip-path: inset(0 0 0 0); } to { clip-path: inset(0 0 0 100%); } }
+@supports(animation-timeline:view()) { @media(prefers-reduced-motion:no-preference) { .compo-2121caea .passage { animation: compo-2121caea-passageLames linear both; animation-timeline: --couper; animation-range: entry 10% cover 55%; }
+.compo-2121caea .lame-a { animation: compo-2121caea-ouvrirLameA linear both; animation-timeline: --couper; animation-range: entry 10% cover 55%; }
+.compo-2121caea .lame-b { animation: compo-2121caea-ouvrirLameB linear both; animation-timeline: --couper; animation-range: entry 10% cover 55%; }
+.compo-2121caea .pointes { animation: compo-2121caea-couperPointes linear both; animation-timeline: --couper; animation-range: entry 10% cover 55%; } } }
+@media(min-width:52rem) { .compo-2121caea .coupe { grid-template-columns: 53% 47%; min-height: 84svh; }
+.compo-2121caea .coupe figure { height: min(82svh,853px); align-self: center; }
+.compo-2121caea .atelier { padding: clamp(42px,5vw,94px) clamp(30px,4vw,82px); }
+.compo-2121caea .atelier h2 { font-size: clamp(86px,9.4vw,166px); }
+.compo-2121caea .echantillon { height: clamp(192px,26svh,320px); } }
+@media(prefers-reduced-motion:reduce) { .compo-2121caea .cheveux, .compo-2121caea .outil { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .compo-2121caea, .compo-2121caea *, .compo-2121caea *::before, .compo-2121caea *::after { animation: none !important; transition: none !important; } }
+@supports not (animation-timeline: view()) { .compo-2121caea, .compo-2121caea *, .compo-2121caea *::before, .compo-2121caea *::after { animation: none !important; transition: none !important; } }
+.compo-48c09d91 { background: #171412; color: #F4F2ED; }
+.compo-48c09d91 .sequence { display: grid; place-items: center; box-sizing: border-box; padding: 12px 6vw; }
+.compo-48c09d91 .plan { display: grid; align-items: center; gap: clamp(12px,2.6svh,34px); width: 100%; max-width: 1390px; margin: auto; }
+.compo-48c09d91 .verre { position: relative; isolation: isolate; overflow: hidden; width: min(100%,44svh,540px); aspect-ratio: 4/5; justify-self: center; border: 5px solid #BCC1BE; border-radius: 49% 49% 4px 4px / 39% 39% 4px 4px; background: linear-gradient(117deg,#A6ABA7,#ECEDE8 33%,#C8CBC7 34%,#DBDEDB 62%,#F2F2ED); box-shadow: inset 0 0 0 2px #F7F7F4,0 0 0 1px #676D6B; box-sizing: border-box; }
+.compo-48c09d91 .cape { position: absolute; inset: 63% -4% -15%; border-radius: 50% 50% 0 0; background: repeating-linear-gradient(105deg,#191614 0 18px,#241F1D 20px,#191614 23px 46px); }
+.compo-48c09d91 .nuque { position: absolute; inset: 27% 39% 32%; background: #BA8262; border-radius: 28%; }
+.compo-48c09d91 .meche-miroir { position: absolute; inset: 7% 22% 11%; overflow: hidden; border-radius: 50% 50% 6% 6% / 26% 26% 3% 3%; background: linear-gradient(95deg,#2B0E08A1,#AE58251A 30%,#FFB8793B 44%,#3B12093D 61%,#4A180C8A),repeating-linear-gradient(89deg,#682612 0 2px,#AB4F27 3px 5px,#DC7843 6px,#873A1D 7px 10px); clip-path: inset(0 0 calc(clamp(0, var(--avance, 1) * 5 - 3.75, 1) * 29.27%) 0); }
+.compo-48c09d91 .eclat { position: absolute; inset: 0; background: linear-gradient(166deg,transparent 20%,#FFD3A650 34%,transparent 43%); transform: translateY(calc(var(--avance, 1) * 20%)); }
+.compo-48c09d91 .peigne { position: absolute; z-index: 3; left: 15%; width: 70%; height: 8%; top: 49%; background: linear-gradient(#0B0A09,#38312C 32%,transparent 33%); border-radius: 5px 5px 0 0; transform: translateY(calc((var(--avance, 1) - 1) * 125%)); }
+.compo-48c09d91 .dents { position: absolute; inset: 28% 1% 0; background: repeating-linear-gradient(90deg,#161412 0 3px,transparent 3px 7px); }
+.compo-48c09d91 .outil { position: absolute; z-index: 4; top: 65%; left: 4%; width: 55%; transform: translate(calc(clamp(0, var(--avance, 1) * 4 - 2, 1) * 74%),-48%); }
+.compo-48c09d91 .outil svg { display: block; width: 100%; height: auto; overflow: visible; }
+.compo-48c09d91 .acier-haut, .compo-48c09d91 .acier-bas { transform-origin: 94px 54px; }
+.compo-48c09d91 .acier-haut { transform: rotate(calc(clamp(0, var(--avance, 1) * 5 - 3, 1) * 8deg)); }
+.compo-48c09d91 .acier-bas { transform: rotate(calc(clamp(0, var(--avance, 1) * 5 - 3, 1) * -8deg)); }
+.compo-48c09d91 .trait { position: absolute; left: 10%; right: 10%; top: 65%; height: 2px; background: #FFF3E5; box-shadow: 0 1px 0 #733019; transform-origin: left; transform: scaleX(clamp(0, var(--avance, 1) * 5 - 3, 1)); }
+.compo-48c09d91 .resultat { position: absolute; left: 8%; bottom: 7%; color: #FFD0B2; font: 500 clamp(17px,2vw,28px)/1.2 var(--corps); }
+.compo-48c09d91 .recit { min-width: 0; max-width: 570px; }
+.compo-48c09d91 .recit h2 { font: 400 clamp(36px,10vw,72px)/.95 var(--titre); margin: 0 0 10px; color: #F4F2ED; }
+.compo-48c09d91 .moments { min-height: 4.2em; display: grid; align-items: start; }
+.compo-48c09d91 .moments p { grid-area: 1/1; margin: 0; max-width: 32ch; color: #F4F2ED; font: 400 clamp(16px,1.5vw,25px)/1.35 var(--corps); }
+.compo-48c09d91 .recit a { display: inline-block; color: #FFB68D; font: 500 16px/1.3 var(--corps); padding: 8px 0; text-decoration: underline; text-underline-offset: 5px; }
+@media(min-width:52rem) { .compo-48c09d91 .plan { grid-template-columns: 53% 47%; gap: 0; }
+.compo-48c09d91 .verre { width: min(95%,54svh,630px); }
+.compo-48c09d91 .recit { padding-inline: 6%; }
+.compo-48c09d91 .recit h2 { font-size: clamp(64px,7.5vw,124px); margin-bottom: 26px; }
+.compo-48c09d91 .moments { min-height: 7em; }
+.compo-48c09d91 .recit a { font-size: 19px; } }
+@media(max-height:680px) { .compo-48c09d91 .verre { width: min(100%,37svh); }
+.compo-48c09d91 .recit h2 { font-size: 34px; }
+.compo-48c09d91 .moments { min-height: 3.6em; }
+.compo-48c09d91 .moments p { font-size: 15px; }
+.compo-48c09d91 .plan { gap: 10px; } }
+@media(prefers-reduced-motion:reduce) { .compo-48c09d91 .meche-miroir { clip-path: inset(0 0 29.27% 0); }
+.compo-48c09d91 .trait { transform: scaleX(1); }
+.compo-48c09d91 .moments p { display: none; }
+.compo-48c09d91 .moments p:last-child { display: block; } }
+@media (prefers-reduced-motion: reduce) { .compo-48c09d91, .compo-48c09d91 *, .compo-48c09d91 *::before, .compo-48c09d91 *::after { animation: none !important; transition: none !important; } }
+.compo-aca5c925 { background: #F1F1ED; color: #171412; overflow: hidden; }
+.compo-aca5c925 .suite { max-width: 1800px; margin: auto; }
+.compo-aca5c925 .nuances { display: grid; align-items: center; gap: 0; }
+.compo-aca5c925 .matiere { position: relative; margin: 0; width: 100%; max-width: 1280px; height: clamp(260px,43svh,540px); max-height: 719px; overflow: hidden; background: #3B2119; view-timeline-name: --reflet; view-timeline-axis: block; }
+.compo-aca5c925 .matiere img { display: block; width: 100%; height: 100%; max-width: 1280px; max-height: 719px; object-fit: cover; object-position: 50% 45%; }
+.compo-aca5c925 .matiere:after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg,transparent 50%,#170D09C9); pointer-events: none; }
+.compo-aca5c925 .matiere figcaption { position: absolute; z-index: 3; left: 6%; bottom: 7%; max-width: 24ch; color: #fff; font: 500 clamp(17px,1.35vw,24px)/1.3 var(--corps); }
+.compo-aca5c925 .lumiere { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(164deg,transparent 33%,#FFC79149 47%,#FFE2BF21 53%,transparent 68%); mix-blend-mode: screen; }
+.compo-aca5c925 .peigne { position: absolute; z-index: 2; top: 0; bottom: 0; left: 80%; width: 13%; background: linear-gradient(90deg,transparent 69%,#15110E 70%,#332F2B 84%,#0F0E0D 95%); transform: rotate(11deg) translateY(4%); border-radius: 5px; }
+.compo-aca5c925 .dents { position: absolute; inset: 1% 25% 1% 0; background: repeating-linear-gradient(180deg,#141210 0 3px,transparent 3px 8px); }
+.compo-aca5c925 .prestations { padding: 36px 6vw 48px; display: grid; gap: 28px; min-width: 0; }
+.compo-aca5c925 .intro { margin: 0; max-width: 28ch; font: 500 clamp(18px,1.6vw,27px)/1.3 var(--corps); color: #8E351B; }
+.compo-aca5c925 .ligne { position: relative; scroll-margin-top: 130px; padding-top: 14px; border-top: 1px solid #9A9690; }
+.compo-aca5c925 .ligne:before { content: ''; position: absolute; top: -2px; left: 0; width: 44px; height: 3px; background: #A63D1D; }
+.compo-aca5c925 .ligne h2, .compo-aca5c925 .rue h2 { margin: 0; font: 400 clamp(54px,13vw,110px)/.95 var(--titre); color: #171412; }
+.compo-aca5c925 .ligne p, .compo-aca5c925 .rue p { max-width: 39ch; font: 400 clamp(16px,1.2vw,21px)/1.45 var(--corps); margin: 12px 0 0; }
+.compo-aca5c925 .ligne a { display: inline-block; margin: 14px 0 0; color: #8A3219; font: 600 15px/1.3 var(--corps); text-decoration: underline; text-underline-offset: 5px; }
+.compo-aca5c925 .adresse { display: flex; align-items: center; gap: clamp(14px,5vw,90px); padding: 32px 6vw; background: #A63D1D; color: #fff; overflow: hidden; }
+.compo-aca5c925 .numero { font: 400 clamp(105px,27vw,410px)/.85 var(--titre); margin: 0; letter-spacing: -.03em; align-self: flex-start; color: #F4F2ED; }
+.compo-aca5c925 .rue { min-width: 0; }
+.compo-aca5c925 .rue h2 { color: #fff; font-size: clamp(35px,7vw,90px); }
+.compo-aca5c925 .rue p { color: #fff; font-size: clamp(14px,1.2vw,21px); }
+.compo-aca5c925 .rue .btn { display: inline-flex; background: #F4F2ED; color: #171412; margin-top: 22px; padding: 15px 19px; white-space: nowrap; }
+@keyframes compo-aca5c925-passerPeigne { 0% { transform: translateX(-600%) rotate(11deg); } 48% { transform: translateX(-315%) rotate(8deg); } 100% { transform: translateX(0) rotate(11deg); } }
+@keyframes compo-aca5c925-suivreReflet { 0% { transform: translate(-45%,-25%); opacity: .25; } 48% { transform: translate(0,0); opacity: 1; } 100% { transform: translate(27%,22%); opacity: .65; } }
+@supports(animation-timeline:view()) { @media(prefers-reduced-motion:no-preference) { .compo-aca5c925 .peigne { animation: compo-aca5c925-passerPeigne linear both; animation-timeline: --reflet; animation-range: entry 5% cover 78%; }
+.compo-aca5c925 .lumiere { animation: compo-aca5c925-suivreReflet linear both; animation-timeline: --reflet; animation-range: entry 5% cover 78%; } } }
+@media(min-width:52rem) { .compo-aca5c925 .nuances { grid-template-columns: 56% 44%; padding: clamp(44px,5vw,88px) 0; }
+.compo-aca5c925 .matiere { height: min(65svh,719px); border-radius: 0 47% 47% 0 / 0 50% 50% 0; }
+.compo-aca5c925 .matiere figcaption { left: 8%; bottom: 11%; }
+.compo-aca5c925 .prestations { padding: 24px clamp(36px,5vw,88px); gap: clamp(26px,2.5vw,54px); }
+.compo-aca5c925 .ligne h2 { font-size: clamp(65px,6.8vw,115px); }
+.compo-aca5c925 .adresse { padding: clamp(32px,4vw,70px) 7vw; }
+.compo-aca5c925 .numero { font-size: clamp(190px,20vw,370px); }
+.compo-aca5c925 .rue { display: grid; grid-template-columns: 1fr 1fr; column-gap: 5vw; align-items: start; width: 100%; }
+.compo-aca5c925 .rue h2 { grid-column: 1/-1; }
+.compo-aca5c925 .rue .btn { justify-self: start; align-self: end; } }
+@media(max-width:370px) { .compo-aca5c925 .adresse { flex-direction: column; align-items: flex-start; }
+.compo-aca5c925 .numero { font-size: 100px; } }
+@media (prefers-reduced-motion: reduce) { .compo-aca5c925, .compo-aca5c925 *, .compo-aca5c925 *::before, .compo-aca5c925 *::after { animation: none !important; transition: none !important; } }
+@supports not (animation-timeline: view()) { .compo-aca5c925, .compo-aca5c925 *, .compo-aca5c925 *::before, .compo-aca5c925 *::after { animation: none !important; transition: none !important; } }
+.compo-fc16eb95 { background: #E3E4E0; color: #171412; scroll-margin-top: 115px; }
+.compo-fc16eb95 .cabine { display: grid; align-items: center; gap: 18px; max-width: 1460px; margin: auto; padding: 28px 6vw 42px; box-sizing: border-box; --hauteur: 355px; }
+.compo-fc16eb95 .reflet { margin: 0; width: min(100%,32svh,390px); justify-self: center; }
+.compo-fc16eb95 .cadre { border-radius: 50% 50% 5px 5px / 42% 42% 5px 5px; background: linear-gradient(110deg,#777A78,#FAFAF7 23%,#999E9C 48%,#F8F9F6 74%,#777A78); padding: 6px; box-shadow: 0 10px 22px #17141220; }
+.compo-fc16eb95 .cadre svg { display: block; width: 100%; height: auto; border-radius: inherit; overflow: hidden; }
+.compo-fc16eb95 .masse { transform-box: view-box; clip-path: inset(0 0 calc(410px - var(--hauteur)) 0); transition: clip-path .56s cubic-bezier(.22,.75,.2,1); }
+.compo-fc16eb95 .guide { transform-box: view-box; transform: translateY(calc(var(--hauteur) - 250px)); transition: transform .56s cubic-bezier(.22,.75,.2,1); }
+.compo-fc16eb95 .cabine:has(.long:checked) { --hauteur: 296px; }
+.compo-fc16eb95 .cabine:has(.milieu:checked) { --hauteur: 250px; }
+.compo-fc16eb95 .cabine:has(.court:checked) { --hauteur: 207px; }
+.compo-fc16eb95 .position { margin: 12px 0 0; min-height: 1.4em; color: #783219; font: 600 clamp(15px,1.2vw,20px)/1.3 var(--corps); }
+.compo-fc16eb95 .position p, .compo-fc16eb95 .phrase p { margin: 0; }
+.compo-fc16eb95 .dessous, .compo-fc16eb95 .epaules, .compo-fc16eb95 .dessus { display: none; }
+.compo-fc16eb95 .cabine:has(.long:checked) .initial, .compo-fc16eb95 .cabine:has(.milieu:checked) .initial, .compo-fc16eb95 .cabine:has(.court:checked) .initial { display: none; }
+.compo-fc16eb95 .cabine:has(.long:checked) .dessous, .compo-fc16eb95 .cabine:has(.milieu:checked) .epaules, .compo-fc16eb95 .cabine:has(.court:checked) .dessus { display: block; }
+.compo-fc16eb95 .conseil { min-width: 0; max-width: 620px; }
+.compo-fc16eb95 .conseil h2 { margin: 0 0 12px; font: 400 clamp(43px,11vw,82px)/.96 var(--titre); letter-spacing: -.01em; color: #171412; }
+.compo-fc16eb95 .conseil>p { margin: 0; max-width: 37ch; font: 400 clamp(15px,1.2vw,21px)/1.4 var(--corps); }
+.compo-fc16eb95 .longueurs { margin: 16px 0; border-top: 1px solid #A8A8A2; }
+.compo-fc16eb95 .longueurs label { display: flex; align-items: center; gap: 12px; min-height: 46px; border-bottom: 1px solid #A8A8A2; cursor: pointer; font: 500 clamp(16px,1.2vw,21px)/1.3 var(--corps); }
+.compo-fc16eb95 .longueurs label:hover, .compo-fc16eb95 .longueurs label:has(input:checked) { color: #813019; }
+.compo-fc16eb95 .longueurs input { accent-color: #A63D1D; width: 19px; height: 19px; margin: 0; flex: none; }
+.compo-fc16eb95 .longueurs label:focus-within { outline: 3px solid #A63D1D; outline-offset: 2px; }
+.compo-fc16eb95 .phrase { min-height: 3.8em; max-width: 38ch; color: #733019; font: 500 clamp(16px,1.32vw,22px)/1.4 var(--corps); }
+.compo-fc16eb95 .conseil .btn { display: inline-flex; align-items: center; justify-content: center; background: #A63D1D; color: #fff; padding: 15px 22px; margin-top: 10px; font: 600 16px/1.2 var(--corps); }
+@media(min-width:52rem) { .compo-fc16eb95 .cabine { grid-template-columns: 48% 1fr; gap: 7%; padding-block: clamp(55px,7svh,110px); min-height: 84svh; }
+.compo-fc16eb95 .reflet { width: min(100%,62svh,620px); }
+.compo-fc16eb95 .cadre { padding: clamp(7px,.75vw,14px); }
+.compo-fc16eb95 .position { margin-top: 17px; }
+.compo-fc16eb95 .conseil h2 { font-size: clamp(60px,6.4vw,108px); margin-bottom: 23px; }
+.compo-fc16eb95 .longueurs { margin: 24px 0 20px; }
+.compo-fc16eb95 .longueurs label { min-height: clamp(52px,6.3svh,74px); }
+.compo-fc16eb95 .phrase { min-height: 4em; }
+.compo-fc16eb95 .conseil .btn { padding: 17px 26px; } }
+@media(max-width:51.99rem) and (max-height:740px) { .compo-fc16eb95 .cabine { gap: 12px; padding-block: 18px 30px; }
+.compo-fc16eb95 .reflet { width: min(100%,27svh); }
+.compo-fc16eb95 .conseil h2 { font-size: 38px; }
+.compo-fc16eb95 .longueurs { margin: 12px 0; }
+.compo-fc16eb95 .longueurs label { min-height: 44px; }
+.compo-fc16eb95 .phrase { min-height: 3.6em; } }
+@media(prefers-reduced-motion:reduce) { .compo-fc16eb95 .masse, .compo-fc16eb95 .guide { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .compo-fc16eb95, .compo-fc16eb95 *, .compo-fc16eb95 *::before, .compo-fc16eb95 *::after { animation: none !important; transition: none !important; } }
 </style>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:title" content="Lazib Coiffure | Coiffeur à Gentilly">
@@ -201,20 +266,24 @@
 </div>
 </header>
 <main>
-<section class="compo compo-a5bcabb6" id="coupe">
-<div class="poster"><figure class="portrait" data-entre="non"><img src="images/meche.svg" alt="Longues boucles cuivrées éclairées par une fenêtre" width="989" height="1280"></figure><div class="entete"><p>Coiffeur à Gentilly</p><div class="services"><a href="index.html#coupe">Coupe</a><a href="index.html#couleur">Couleur</a><a href="index.html#soins">Soins</a></div></div><h1 data-entre="non">Ça remonte<br>de combien ?</h1><div class="experience"><label class="commande"><input type="checkbox" aria-label="Tendre ou relâcher la boucle"><span class="tendre">Tendre la boucle</span><span class="lacher">Relâcher la boucle</span></label><div class="dessin" aria-hidden="true"><div class="repere"><span>Au naturel</span></div><div class="fibre" data-geste="suit"><svg viewBox="0 0 230 480" fill="none" preserveAspectRatio="none"><g class="spirale" stroke-linecap="round"><path d="M110 -22 C222 20 213 84 112 93 C8 102 12 154 109 166 C219 180 218 230 116 243 C10 256 13 306 107 321 C204 337 197 382 119 397 C51 412 58 452 112 463" stroke="#482014" stroke-width="34"></path><path d="M110 -22 C222 20 213 84 112 93 C8 102 12 154 109 166 C219 180 218 230 116 243 C10 256 13 306 107 321 C204 337 197 382 119 397 C51 412 58 452 112 463" stroke="#A34622" stroke-width="28"></path><path d="M107 -22 C214 20 207 79 111 88 C4 98 10 150 108 160 C215 174 212 226 115 237 C8 251 10 301 107 315 C202 330 194 376 117 391 C48 406 54 448 110 457" stroke="#DC804B" stroke-width="9"></path><path d="M107 -22 C214 20 207 79 111 88 C4 98 10 150 108 160 C215 174 212 226 115 237 C8 251 10 301 107 315 C202 330 194 376 117 391 C48 406 54 448 110 457" stroke="#FAC28B" stroke-width="2"></path><path d="M119 -22 C237 21 215 94 114 101 C18 109 22 159 111 174 C229 191 220 239 116 252 C21 263 21 311 112 330 C210 346 207 392 122 406 C58 420 70 461 123 470" stroke="#682D18" stroke-width="3"></path><path d="M94 -16 C209 25 190 70 107 79 C-5 92 0 151 102 155 C207 162 209 219 109 230 C-5 243 0 303 103 310 C193 317 188 371 116 384 C32 398 49 455 103 463" stroke="#C16A36" stroke-width="2"></path><path d="M104 -20 C230 17 221 91 128 97 M92 166 C226 173 226 234 128 248 M93 319 C211 333 205 383 132 401" stroke="#FFCCA0" stroke-width="1.5"></path></g></svg></div><div class="pinces"><svg viewBox="0 0 180 74" fill="none"><path d="M178 6 L80 10 C56 11 39 20 37 30 C37 38 47 42 62 41 L178 35" fill="#D39B78" stroke="#421E15" stroke-width="1.5"></path><path d="M180 35 L67 35 C54 36 46 42 47 51 C49 65 74 67 90 65 L180 58" fill="#E6B28D" stroke="#421E15" stroke-width="1.5"></path><path d="M42 28 Q52 18 71 22 L70 34 Q50 38 42 28 M52 51 Q65 42 80 45 L79 58 Q61 62 52 51" fill="#F3D0B5"></path><path d="M107 13 Q99 22 105 32 M119 39 Q111 46 117 60" stroke="#A66F52" stroke-width="1.5"></path></svg></div></div><div class="observation" aria-live="polite"><p class="repos">Une boucle reprend sa forme dès qu’on la lâche.</p><p class="tension">Entre les doigts, la même mèche paraît plus longue.</p></div></div><div class="bas"><p>19 avenue Paul Vaillant Couturier<br>94250 Gentilly</p><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=19%20avenue%20Paul%20Vaillant%20Couturier%2C%2094250%20Gentilly%2C%20France">Venir au salon</a></div></div>
+<section class="compo compo-cd89e5a0" id="coupe">
+<div class="poster"><figure class="portrait" data-entre="pose"><img src="images/meche.svg" alt="Longues boucles cuivrées éclairées par une fenêtre" width="989" height="1280"></figure><div class="experience"><label class="prise"><input type="checkbox" aria-label="Maintenir la mèche tendue ou la relâcher"><span class="dessin" data-geste="suit"><svg viewBox="0 0 320 420" fill="none" aria-hidden="true"><path d="M12 262H310" stroke="#876653" stroke-dasharray="4 5"></path><g class="boucle" stroke-linecap="round"><path d="M133 0C270 22 239 66 139 72S31 118 137 134S246 181 139 193S50 244 135 262" stroke="#492012" stroke-width="37"></path><path d="M133 0C270 22 239 66 139 72S31 118 137 134S246 181 139 193S50 244 135 262" stroke="#A44924" stroke-width="30"></path><path d="M132 -5C262 18 236 60 136 66S28 113 134 128S243 175 136 187S47 238 132 256" stroke="#DB7942" stroke-width="10"></path><path d="M132 -5C262 18 236 60 136 66S28 113 134 128S243 175 136 187S47 238 132 256" stroke="#FFD09F" stroke-width="2.5"></path><path d="M139 7C279 29 243 74 144 80S39 126 142 142S254 189 144 201S59 252 142 270" stroke="#71301A" stroke-width="3"></path><path d="M122 -8C251 10 222 53 126 59S16 106 125 121S232 168 126 180S37 232 122 249" stroke="#E29563" stroke-width="2"></path></g><g class="doigts"><path d="M327 232L166 233Q126 233 122 250Q120 263 145 266L327 268" fill="#CC9271" stroke="#693D2B" stroke-width="2"></path><path d="M327 265L151 262Q122 262 121 277Q119 295 153 298L327 290" fill="#E4AF8B" stroke="#693D2B" stroke-width="2"></path><path d="M128 249Q137 239 160 240L159 257Q135 260 128 249M127 276Q137 267 159 270L160 287Q136 289 127 276" fill="#F4D0B4"></path><path d="M217 237Q209 249 216 261M224 269Q216 280 223 292" stroke="#A66F52" stroke-width="2"></path></g></svg></span><span class="instruction"><span class="libre">Appuyez sur la boucle pour la tendre</span><span class="tenue">Relâchez la boucle</span></span></label><div class="observation" aria-live="polite"><p class="repos">Une boucle reprend sa forme dès qu’on la lâche.</p><p class="tension">Entre les doigts, la même mèche paraît plus longue.</p></div></div><div class="lecture"><div class="question" data-entre="monte"><p>Coupe, couleur et soins à Gentilly</p><h1>Ça remonte<br>de combien ?</h1></div><div class="services"><a href="index.html#ciseaux">Coupe</a><a href="index.html#couleur">Couleur</a><a href="index.html#soins">Soins</a></div><div class="bas"><p>19 avenue Paul Vaillant Couturier<br>94250 Gentilly</p><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=19%20avenue%20Paul%20Vaillant%20Couturier%2C%2094250%20Gentilly%2C%20France">Venir au salon</a></div></div></div>
 </section>
 
-<section class="compo compo-f2b2d778" id="ciseaux">
-<div class="coupe"><figure data-entre="non"><img src="images/peigne.svg" alt="Un peigne sépare une mèche humide tenue entre les doigts" width="1280" height="853" loading="lazy"></figure><div class="atelier"><p class="legende">La coupe</p><h2>Juste les<br>pointes ?</h2><p class="explication">On peut garder une ligne bien nette ou alléger le bord avec la pointe des ciseaux.</p><div class="essai"><div class="echantillon" aria-hidden="true"><div class="cheveux"></div><svg class="outil" viewBox="0 0 160 270" fill="none"><g class="lame-a"><path d="M74 154 Q67 71 47 5 Q46 82 58 152 L90 204" fill="#A2A8AA" stroke="#F9F8F5" stroke-width="2"></path><ellipse cx="106" cy="225" rx="22" ry="29" transform="rotate(-25 106 225)" stroke="#CBCECF" stroke-width="8"></ellipse><path d="M123 248 Q131 265 148 259" stroke="#CBCECF" stroke-width="7" stroke-linecap="round"></path></g><g class="lame-b"><path d="M65 151 Q87 66 112 6 Q108 84 79 156 L48 202" fill="#E0E2E1" stroke="#fff" stroke-width="2"></path><ellipse cx="35" cy="223" rx="22" ry="29" transform="rotate(20 35 223)" stroke="#E1E2DF" stroke-width="8"></ellipse></g><circle cx="72" cy="150" r="9" fill="#747B7D" stroke="#fff" stroke-width="2"></circle><path d="M68 154 L76 146" stroke="#F9F8F5" stroke-width="2"></path></svg></div><div class="choix"><label><input type="radio" name="finition" checked=""> Bord net</label><label><input type="radio" name="finition"> Bord allégé</label></div><p class="net">« Je voudrais voir une ligne franche au bout de mes cheveux. »</p><p class="pique">« Je voudrais garder la longueur, mais adoucir les pointes. »</p></div></div></div>
+<section class="compo compo-2121caea" id="ciseaux">
+<div class="coupe"><figure data-entre="pose"><img src="images/peigne.svg" alt="Un peigne sépare une mèche humide tenue entre les doigts" width="1280" height="853" loading="lazy"></figure><div class="atelier"><div class="explication" data-entre="monte"><p class="legende">La coupe</p><h2>Juste les<br>pointes ?</h2><p>On peut garder une ligne bien nette ou alléger le bord avec la pointe des ciseaux.</p></div><div class="essai"><div class="echantillon" aria-hidden="true"><div class="cheveux"></div><div class="pointes"></div><div class="passage"><svg class="outil" viewBox="0 0 260 110" fill="none"><g class="lame-a"><path d="M95 55Q170 48 253 38Q199 55 95 61L53 82" fill="#BDC3C3" stroke="#F8F8F5" stroke-width="2"></path><ellipse cx="33" cy="83" rx="24" ry="18" stroke="#D7DAD9" stroke-width="7"></ellipse><path d="M15 94Q6 106 2 98" stroke="#E0E2DF" stroke-width="6" stroke-linecap="round"></path></g><g class="lame-b"><path d="M95 55Q170 62 253 72Q199 55 95 49L53 28" fill="#E5E8E7" stroke="#FFF" stroke-width="2"></path><ellipse cx="33" cy="27" rx="24" ry="18" stroke="#E2E6E4" stroke-width="7"></ellipse></g><circle cx="95" cy="55" r="8" fill="#727B7D" stroke="#FFF" stroke-width="2"></circle><path d="M91 59L99 51" stroke="#FFF" stroke-width="2"></path></svg></div></div><div class="choix" role="radiogroup" aria-label="Choisir la finition des pointes"><label><input class="franc" type="radio" name="finition" checked=""><span>Bord net</span></label><label><input class="leger" type="radio" name="finition"><span>Bord allégé</span></label></div><div class="parole" aria-live="polite"><p class="net">« Je voudrais voir une ligne franche au bout de mes cheveux. »</p><p class="pique">« Je voudrais garder la longueur, mais adoucir les pointes. »</p></div></div></div></div>
 </section>
 
-<section class="compo compo-9638d62e" id="salon">
-<div class="suite"><figure class="matiere" data-entre="pose"><img src="images/reflets.svg" alt="Gros plan sur des cheveux auburn lisses aux reflets lumineux" width="1280" height="719" loading="lazy"><figcaption>La lumière révèle la nuance avant la couleur.</figcaption></figure><div class="prestations"><p class="intro">Devant le miroir, on commence par regarder la matière.</p><div class="ligne" id="couleur"><h2>Couleur</h2><p>Vous voulez retrouver votre couleur ou en changer ? Une photo prise à la lumière du jour aide à montrer la nuance qui vous plaît.</p><a href="index.html#miroir">Comparer dans le miroir</a></div><div class="ligne" id="soins"><h2>Soins</h2><p>Après le shampoing, vos cheveux s’emmêlent plutôt près des racines ou sur les longueurs ? C’est un bon point de départ pour choisir un soin.</p><a href="index.html#ciseaux">Voir le geste de coupe</a></div></div><div class="adresse"><p class="numero" aria-hidden="true">19</p><div class="rue"><h2>Lazib Coiffure</h2><p>19 avenue Paul Vaillant Couturier<br>94250 Gentilly</p><p>Du lundi au samedi, de 9 h à 19 h.<br>Horaires à confirmer.</p><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=19%20avenue%20Paul%20Vaillant%20Couturier%2C%2094250%20Gentilly%2C%20France">Venir au salon</a></div></div></div>
+<section class="compo compo-48c09d91" id="geste">
+<div class="sequence" data-epingle=""><div class="plan"><div class="verre"><div class="cape"></div><div class="nuque"></div><div class="meche-miroir"><div class="eclat"></div></div><div class="peigne" data-etape="1"><div class="dents"></div></div><div class="outil" data-etape="2"><svg viewBox="0 0 260 112" fill="none" aria-hidden="true"><g class="acier-haut"><path d="M94 54Q152 44 253 30Q190 53 94 60L53 80" fill="#C3C8C9" stroke="#F7F7F4" stroke-width="2"></path><ellipse cx="34" cy="84" rx="23" ry="18" stroke="#CACFD0" stroke-width="8"></ellipse></g><g class="acier-bas"><path d="M94 54Q152 64 253 78Q190 55 94 48L53 28" fill="#F6F7F4" stroke="#FFF" stroke-width="2"></path><ellipse cx="34" cy="26" rx="23" ry="18" stroke="#E6E9E7" stroke-width="8"></ellipse></g><circle cx="94" cy="54" r="9" fill="#6D7476" stroke="#FFF" stroke-width="2"></circle><path d="M90 58L98 50" stroke="#FFF" stroke-width="2"></path></svg></div><div class="trait" data-etape="3"></div><div class="resultat" data-etape="4"><span>Aux épaules</span></div></div><div class="recit"><h2>Devant le miroir</h2><div class="moments" data-moments=""><p>La mèche tombe naturellement dans le dos.</p><p>Le peigne rassemble les cheveux sans les tirer.</p><p>Les ciseaux se placent à hauteur des épaules.</p><p>Les lames suivent la même ligne, d’un côté à l’autre.</p><p>Les pointes effleurent les épaules. Et vous, où les voulez-vous ?</p></div><a href="index.html#miroir">Choisir ma longueur</a></div></div></div>
 </section>
 
-<section class="compo compo-97104400" id="miroir">
-<div class="miroir-scene" data-epingle=""><div class="cabine"><div class="reflet"><div class="cadre"><svg viewBox="0 0 360 410" fill="none" aria-hidden="true"><path d="M0 0H360V410H0Z" fill="#D9DAD6"></path><path d="M0 0H92L266 410H207Z" fill="#E9EAE6"></path><path d="M310 0H332L360 70V121Z" fill="#F4F2ED"></path><path d="M146 147H214L222 230Q230 245 275 256Q330 270 360 315V410H0V315Q30 270 85 256Q130 245 138 230Z" fill="#B97E60"></path><path d="M0 310Q24 275 86 255L126 239Q180 270 234 239L274 255Q336 275 360 310V410H0Z" fill="#171412"></path><path d="M126 239Q180 273 234 239L244 245Q183 289 116 245Z" fill="#39332F"></path><path d="M77 270Q112 313 110 410M284 270Q248 316 250 410M43 293Q80 346 70 410M318 293Q288 349 292 410" stroke="#39332F" stroke-width="2"></path><g class="masse"><path d="M180 29C108 29 84 80 85 140C87 201 67 246 77 337Q177 369 283 337C293 246 273 201 275 140C276 80 252 29 180 29Z" fill="#552516"></path><path d="M180 33C122 33 93 78 96 143C99 207 83 277 91 340Q177 360 270 339C276 266 259 208 264 143C268 78 238 33 180 33Z" fill="#8F4023"></path><path d="M176 35C116 48 117 106 114 165S95 278 109 345M184 35C244 48 243 106 246 165S265 278 251 345M170 40C127 80 142 124 128 195S122 291 130 352M190 40C233 80 218 124 232 195S238 291 230 352" stroke="#B85B30" stroke-width="12"></path><path d="M161 41C113 60 106 112 104 165S84 280 98 345M199 41C247 60 254 112 256 165S276 280 262 345M165 48C135 88 135 116 139 170S120 281 140 355M195 48C225 88 225 116 221 170S240 281 220 355M174 52C154 100 171 155 161 215S158 317 166 355M186 52C206 100 189 155 199 215S202 317 194 355" stroke="#DC804B" stroke-width="2.5" stroke-linecap="round"></path><g class="temoin"><path d="M176 102Q162 173 173 224T171 355" stroke="#A84D27" stroke-width="24"></path><path d="M170 105Q159 170 170 224T168 355M180 105Q169 170 180 224T178 355" stroke="#E98D54" stroke-width="2"></path><path d="M175 106Q164 170 175 224T173 355" stroke="#F9BC89" stroke-width="1"></path></g></g><g class="guide"><path d="M25 250H335" stroke="#171412" stroke-width="3" stroke-dasharray="5 5"></path><path d="M25 250H335" stroke="#F4F2ED" stroke-width="1.5" stroke-dasharray="5 5"></path><path d="M24 244V256M336 244V256" stroke="#A63D1D" stroke-width="3"></path></g></svg></div><p>Avant et après la coupe · Illustration</p></div><div class="conseil"><h2>Et de dos,<br>ça donne quoi ?</h2><p>Le miroir aide à choisir une longueur que l’on pourra expliquer au salon.</p><div class="longueurs" role="radiogroup" aria-label="Comparer les longueurs dans le miroir"><label><input type="radio" name="longueur-miroir" checked=""><span>Avant la coupe</span></label><label><input type="radio" name="longueur-miroir"><span>Sous les épaules</span></label><label><input type="radio" name="longueur-miroir"><span>Aux épaules</span></label><label><input type="radio" name="longueur-miroir"><span>Au-dessus des épaules</span></label></div><div class="phrase" aria-live="polite"><p class="initial">Choisissez une longueur pour voir la différence dans le miroir.</p><p class="dessous">« Je veux que mes cheveux dépassent encore les épaules une fois secs. »</p><p class="epaules">« Je voudrais que les pointes effleurent mes épaules au naturel. »</p><p class="dessus">« Je voudrais dégager les épaules tout en gardant la nuque couverte. »</p></div><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=19%20avenue%20Paul%20Vaillant%20Couturier%2C%2094250%20Gentilly%2C%20France">Venir au salon</a></div></div></div>
+<section class="compo compo-aca5c925" id="salon">
+<div class="suite"><div class="nuances"><figure class="matiere" data-entre="pose"><img src="images/reflets.svg" alt="Gros plan sur des cheveux auburn lisses aux reflets lumineux" width="1280" height="719" loading="lazy"><div class="lumiere" aria-hidden="true"></div><div class="peigne" aria-hidden="true"><div class="dents"></div></div><figcaption>La matière, la couleur, le soin.</figcaption></figure><div class="prestations" data-entre="monte"><p class="intro">Devant le miroir, on commence par regarder la matière.</p><div class="ligne" id="couleur"><h2>Couleur</h2><p>Vous voulez retrouver votre couleur ou en changer ? Une photo prise à la lumière du jour aide à montrer la nuance qui vous plaît.</p><a href="index.html#miroir">Comparer dans le miroir</a></div><div class="ligne" id="soins"><h2>Soins</h2><p>Après le shampoing, vos cheveux s’emmêlent plutôt près des racines ou sur les longueurs ? C’est un bon point de départ pour choisir un soin.</p><a href="index.html#ciseaux">Voir le geste de coupe</a></div></div></div><div class="adresse"><p class="numero" aria-hidden="true">19</p><div class="rue"><h2>Lazib Coiffure</h2><p>19 avenue Paul Vaillant Couturier<br>94250 Gentilly</p><p>Du lundi au samedi, de 9 h à 19 h.<br>Horaires à confirmer.</p><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=19%20avenue%20Paul%20Vaillant%20Couturier%2C%2094250%20Gentilly%2C%20France">Venir au salon</a></div></div></div>
+</section>
+
+<section class="compo compo-fc16eb95" id="miroir">
+<div class="cabine"><div class="reflet" data-entre="pose"><div class="cadre"><svg viewBox="0 0 360 410" fill="none" aria-hidden="true"><path d="M0 0H360V410H0Z" fill="#D9DAD6"></path><path d="M0 0H92L266 410H207Z" fill="#E9EAE6"></path><path d="M310 0H332L360 70V121Z" fill="#F4F2ED"></path><path d="M146 147H214L222 230Q230 245 275 256Q330 270 360 315V410H0V315Q30 270 85 256Q130 245 138 230Z" fill="#B97E60"></path><path d="M0 310Q24 275 86 255L126 239Q180 270 234 239L274 255Q336 275 360 310V410H0Z" fill="#171412"></path><path d="M126 239Q180 273 234 239L244 245Q183 289 116 245Z" fill="#39332F"></path><path d="M77 270Q112 313 110 410M284 270Q248 316 250 410M43 293Q80 346 70 410M318 293Q288 349 292 410" stroke="#39332F" stroke-width="2"></path><g class="masse"><path d="M180 29C108 29 84 80 85 140C87 201 67 246 77 337Q177 369 283 337C293 246 273 201 275 140C276 80 252 29 180 29Z" fill="#552516"></path><path d="M180 33C122 33 93 78 96 143C99 207 83 277 91 340Q177 360 270 339C276 266 259 208 264 143C268 78 238 33 180 33Z" fill="#8F4023"></path><path d="M176 35C116 48 117 106 114 165S95 278 109 345M184 35C244 48 243 106 246 165S265 278 251 345M170 40C127 80 142 124 128 195S122 291 130 352M190 40C233 80 218 124 232 195S238 291 230 352" stroke="#B85B30" stroke-width="12"></path><path d="M161 41C113 60 106 112 104 165S84 280 98 345M199 41C247 60 254 112 256 165S276 280 262 345M165 48C135 88 135 116 139 170S120 281 140 355M195 48C225 88 225 116 221 170S240 281 220 355M174 52C154 100 171 155 161 215S158 317 166 355M186 52C206 100 189 155 199 215S202 317 194 355" stroke="#DC804B" stroke-width="2.5" stroke-linecap="round"></path><path d="M176 102Q162 173 173 224T171 355" stroke="#A84D27" stroke-width="24"></path><path d="M170 105Q159 170 170 224T168 355M180 105Q169 170 180 224T178 355" stroke="#E98D54" stroke-width="2"></path><path d="M175 106Q164 170 175 224T173 355" stroke="#F9BC89" stroke-width="1"></path></g><g class="guide"><path d="M23 250H337" stroke="#171412" stroke-width="4"></path><path d="M23 250H337" stroke="#FFF5E8" stroke-width="2" stroke-dasharray="7 4"></path><path d="M22 243V257M338 243V257" stroke="#A63D1D" stroke-width="4"></path></g></svg></div><div class="position" aria-live="polite"><p class="initial">Avant la coupe</p><p class="dessous">Sous les épaules</p><p class="epaules">Aux épaules</p><p class="dessus">Au-dessus des épaules</p></div></div><div class="conseil" data-entre="monte"><h2>Et de dos,<br>ça donne quoi ?</h2><p>Comparez les longueurs sur la même silhouette.</p><div class="longueurs" role="radiogroup" aria-label="Comparer la longueur avant et après la coupe"><label><input class="avant" type="radio" name="longueur-miroir" checked=""><span>Avant la coupe</span></label><label><input class="long" type="radio" name="longueur-miroir"><span>Sous les épaules</span></label><label><input class="milieu" type="radio" name="longueur-miroir"><span>Aux épaules</span></label><label><input class="court" type="radio" name="longueur-miroir"><span>Au-dessus des épaules</span></label></div><div class="phrase" aria-live="polite"><p class="initial">Choisissez une longueur pour voir où arriveront les pointes.</p><p class="dessous">« Je veux que mes cheveux dépassent encore les épaules une fois secs. »</p><p class="epaules">« Je voudrais que les pointes effleurent mes épaules au naturel. »</p><p class="dessus">« Je voudrais dégager les épaules tout en gardant la nuque couverte. »</p></div><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=19%20avenue%20Paul%20Vaillant%20Couturier%2C%2094250%20Gentilly%2C%20France">Venir au salon</a></div></div>
 </section>
 </main>
 <footer class="site-footer nuit"><div class="wrap">
